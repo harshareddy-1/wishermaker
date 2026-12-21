@@ -215,8 +215,8 @@
                         <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
                     </svg>
                 </button>
-                
-             
+            </form>
+        </main>
 
         <!-- STEP 2: RESULT CARD SECTION (Hidden until payment verified) -->
         <section id="resultSection" class="hidden space-y-6">
@@ -900,13 +900,15 @@
                     .replace(/"/g, '&quot;');
             }
 
-            openLogModalBtn.addEventListener('click', function () {
-                state.clearLogArmed = false;
-                clearLogBtn.textContent = 'Clear Local Log';
-                renderPaymentLog();
-                logModal.classList.remove('hidden');
-                logModal.classList.add('flex');
-            });
+            if (openLogModalBtn) {
+                openLogModalBtn.addEventListener('click', function () {
+                    state.clearLogArmed = false;
+                    clearLogBtn.textContent = 'Clear Local Log';
+                    renderPaymentLog();
+                    logModal.classList.remove('hidden');
+                    logModal.classList.add('flex');
+                });
+            }
 
             function closeLogModal() {
                 logModal.classList.add('hidden');
@@ -949,7 +951,7 @@
                 }
 
                 renderBlessingCard();
-                window.scrollTo({ top: 0, behavior: 'smooth' });
+                resultSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }
 
             function drawStar(ctx, cx, cy, spikes, outerRadius, innerRadius, color) {
