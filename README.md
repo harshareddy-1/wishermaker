@@ -1,4 +1,4 @@
-# Christmas Blessings Card Maker (Razorpay)
+# Christmas Poster Maker (Razorpay)
 
 ## Setup
 1. Install Node.js (v18+): https://nodejs.org
@@ -10,7 +10,7 @@
    ```powershell
    Copy-Item .env.example .env
    ```
-4. Open `.env` and replace the example values with your Razorpay TEST keys
+4. Open `.env` and replace the placeholders with your Razorpay TEST keys
    (Razorpay Dashboard -> Test Mode -> Settings -> API Keys).
 5. Start the server:
    ```powershell
@@ -27,5 +27,16 @@ Finish KYC in the Razorpay dashboard, generate LIVE keys,
 and put them in `.env` (or your hosting provider's environment settings).
 Never commit `.env` or share the Key Secret.
 
-The Razorpay.me link on the page is a separate payment page. Payments made
-there are not automatically verified by this app and do not unlock a card.
+If the earlier `.env.example` containing real-looking keys was pushed to GitHub,
+rotate those keys in Razorpay before using the deployment.
+
+## Deploy to Netlify
+1. Connect the GitHub repository to Netlify. The included `netlify.toml`
+   configures `npm run build`, publishes `dist`, and deploys the payment functions.
+2. In Netlify, open **Site configuration -> Environment variables** and add
+   `RZP_KEY_ID` and `RZP_KEY_SECRET`. Use Razorpay TEST credentials while testing.
+3. Trigger a new deploy after adding the variables. Use LIVE credentials only
+   when you are ready to accept real payments.
+
+The local Express server and Netlify Functions use the same server-side payment
+logic. Never put the Razorpay Key Secret in `index.html` or commit it to Git.

@@ -1,0 +1,16 @@
+[build]
+command = "npm run build"
+publish = "dist"
+
+[functions]
+directory = "netlify/functions"
+
+[[redirects]]
+from = "/create-order"
+to = "/.netlify/functions/create-order"
+status = 200
+
+[[redirects]]
+from = "/verify-payment"
+to = "/.netlify/functions/verify-payment"
+status = 200

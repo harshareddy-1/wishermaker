@@ -4,6 +4,7 @@
   "description": "Christmas Blessings Card Maker with Razorpay payments",
   "main": "server.js",
   "scripts": {
+    "build": "node build.js",
     "start": "node server.js"
   },
   "dependencies": {

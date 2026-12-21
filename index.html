@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Christmas Blessings Card Maker</title>
+    <title>Christmas Poster Maker</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -12,7 +12,7 @@
     <!-- Google Fonts: Inter, Playfair Display, Cinzel -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
 
     <!-- Razorpay Checkout -->
     <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
@@ -83,14 +83,14 @@
         <header class="text-center mb-8 sm:mb-10">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-medium mb-4">
                 <span>&#10022;</span>
-                <span>Merry Christmas &amp; God's Blessings</span>
+                <span>Christmas wishes, made personal</span>
                 <span>&#10022;</span>
             </div>
             <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-200 drop-shadow">
-                Christmas Blessings Card Maker
+                Christmas Poster Maker
             </h1>
             <p class="mt-3 text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
-                Upload your photo, enter your name, complete a ₹1 or ₹2 secure payment, and instantly unlock a personalized Christian Christmas blessing card with heavenly Jesus artwork.
+                Add your photo and name to a Christmas wishes poster. Choose from 10 clean festive layouts.
             </p>
         </header>
 
@@ -154,11 +154,11 @@
                 <!-- Tier Selection -->
                 <div>
                     <label class="block text-sm font-semibold text-amber-200 mb-3">
-                        3. Choose Your Blessing Card Tier
+                        3. Choose Your Poster Tier
                     </label>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 
-                        <!-- ₹1 Standard Tier -->
+                        <!-- ₹5 Standard Tier -->
                         <button
                             type="button"
                             id="tierStandardBtn"
@@ -166,17 +166,17 @@
                             class="tier-card text-left rounded-2xl p-5 border-2 border-slate-700 bg-slate-900/60 hover:border-amber-400/60 transition-all relative"
                         >
                             <div class="flex items-center justify-between mb-2">
-                                <span class="font-display font-bold text-lg text-slate-100">Standard Blessing</span>
-                                <span class="text-2xl font-extrabold text-amber-300">₹1</span>
+                                <span class="font-display font-bold text-lg text-slate-100">Standard Poster</span>
+                                <span class="text-2xl font-extrabold text-amber-300">₹5</span>
                             </div>
                             <ul class="text-xs text-slate-300 space-y-1.5">
-                                <li>&#10003; 5 random Christian Christmas blessings</li>
-                                <li>&#10003; Classic golden frame &amp; Jesus glow</li>
-                                <li>&#10003; 3 color themes &amp; HD PNG download</li>
+                                <li>&#10003; Add your photo and name</li>
+                                <li>&#10003; All 10 original poster layouts</li>
+                                <li>&#10003; HD PNG download</li>
                             </ul>
                         </button>
 
-                        <!-- ₹2 Deluxe Tier -->
+                        <!-- ₹10 Deluxe Tier -->
                         <button
                             type="button"
                             id="tierDeluxeBtn"
@@ -184,16 +184,16 @@
                             class="tier-card text-left rounded-2xl p-5 border-2 border-amber-400 bg-gradient-to-br from-amber-500/20 via-slate-900/80 to-rose-900/30 deluxe-glow transition-all relative"
                         >
                             <span class="absolute -top-3 right-4 bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-950 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow">
-                                Most Special
+                                Premium choice
                             </span>
                             <div class="flex items-center justify-between mb-2">
-                                <span class="font-display font-bold text-lg text-amber-200">Deluxe Royal</span>
-                                <span class="text-2xl font-extrabold text-yellow-300">₹2</span>
+                                <span class="font-display font-bold text-lg text-amber-200">Deluxe Premium Poster</span>
+                                <span class="text-2xl font-extrabold text-yellow-300">₹10</span>
                             </div>
                             <ul class="text-xs text-amber-100/90 space-y-1.5">
-                                <li>&#10022; Royal triple-gold halo frame &amp; crown</li>
-                                <li>&#10022; Radiant Jesus light rays &amp; white doves</li>
-                                <li>&#10022; Exclusive Deluxe Bible blessings + shuffle</li>
+                                <li>&#10022; All 10 festive layouts</li>
+                                <li>&#10022; Gold frame on your chosen design</li>
+                                <li>&#10022; HD PNG download</li>
                             </ul>
                         </button>
                     </div>
@@ -205,7 +205,7 @@
                     id="proceedPayBtn"
                     class="w-full py-4 px-6 rounded-2xl font-bold text-base sm:text-lg text-slate-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-400 hover:from-amber-200 hover:to-yellow-300 shadow-lg shadow-amber-500/20 active:scale-[0.99] transition-all flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                    <span id="payLabelIdle">Pay <span id="btnAmountLabel">₹2</span> via UPI &amp; Unlock Card</span>
+                    <span id="payLabelIdle">Pay <span id="btnAmountLabel">₹10</span> via UPI &amp; Unlock Poster</span>
                     <span id="payLabelBusy" class="hidden">Please wait...</span>
                     <svg id="payBtnArrow" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
@@ -214,6 +214,13 @@
                         <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
                         <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
                     </svg>
+                </button>
+                <button
+                    type="button"
+                    id="developerPreviewBtn"
+                    class="hidden w-full py-3 px-6 rounded-2xl font-semibold text-sm text-violet-100 border border-violet-400/40 bg-violet-500/10 hover:bg-violet-500/20 transition"
+                >
+                    Developer preview — view all layouts without payment
                 </button>
             </form>
         </main>
@@ -224,39 +231,34 @@
                 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-6">
                     <div>
                         <span id="resultTierBadge" class="inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/40 mb-2">
-                            Deluxe Royal Blessing Unlocked
+                        Deluxe Premium Poster Unlocked
                         </span>
                         <h2 class="font-display text-2xl sm:text-3xl font-bold text-amber-200">
-                            Your Christmas Blessing Card
+                            Your Christmas Poster
                         </h2>
                     </div>
-                    <button
-                        type="button"
-                        id="shuffleBlessingBtn"
-                        class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-200 text-sm font-semibold transition"
-                    >
-                        <span>&#10024;</span>
-                        <span>Shuffle Random Blessing</span>
-                    </button>
                 </div>
 
-                <!-- Theme Switcher -->
-                <div class="flex flex-wrap items-center gap-2 mb-5">
-                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">Theme:</span>
-                    <button type="button" data-theme="gold" class="theme-btn px-3.5 py-2 rounded-xl text-xs font-semibold border border-amber-400 bg-amber-500/25 text-amber-200 transition">
-                        Heavenly Gold
-                    </button>
-                    <button type="button" data-theme="bethlehem" class="theme-btn px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 hover:border-sky-400/60 transition">
-                        Midnight Bethlehem
-                    </button>
-                    <button type="button" data-theme="crimson" class="theme-btn px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 hover:border-rose-400/60 transition">
-                        Festive Crimson
-                    </button>
+                <!-- Poster Layout Picker -->
+                <div class="mb-5">
+                    <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Choose a poster layout</span>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2">
+                        <button type="button" data-template="wreath" aria-pressed="true" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-amber-400 bg-amber-500/25 text-amber-200 transition">🌿 Evergreen Wreath</button>
+                        <button type="button" data-template="fireplace" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🔥 Fireplace</button>
+                        <button type="button" data-template="snowglobe" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">❄ Snow Globe</button>
+                        <button type="button" data-template="candy" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🍬 Candy Cane</button>
+                        <button type="button" data-template="nordic" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🌲 Nordic Winter</button>
+                        <button type="button" data-template="ornament" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🎄 Ornament</button>
+                        <button type="button" data-template="gingerbread" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🍪 Gingerbread</button>
+                        <button type="button" data-template="postcard" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">✉ Christmas Postcard</button>
+                        <button type="button" data-template="aurora" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🌌 Northern Lights</button>
+                        <button type="button" data-template="polaroid" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">📷 Family Polaroid</button>
+                    </div>
                 </div>
 
                 <!-- High-Resolution Canvas Container -->
                 <div class="flex justify-center bg-slate-950/60 rounded-2xl p-3 sm:p-5 border border-slate-800">
-                    <canvas id="blessingCanvas" class="w-full max-w-md rounded-xl shadow-2xl"></canvas>
+                    <canvas id="posterCanvas" class="w-full max-w-md rounded-xl shadow-2xl"></canvas>
                 </div>
 
                 <!-- Action Buttons -->
@@ -269,14 +271,14 @@
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
                         </svg>
-                        <span>Download HD Card (PNG)</span>
+                        <span>Download HD Poster (PNG)</span>
                     </button>
                     <button
                         type="button"
                         id="createAnotherBtn"
                         class="py-3.5 px-5 rounded-2xl font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 transition"
                     >
-                        Create Another Card
+                        Create Another Poster
                     </button>
                 </div>
             </div>
@@ -284,17 +286,17 @@
 
         <section id="services-pricing" class="glass-card rounded-3xl p-6 sm:p-8 mt-8 space-y-5">
             <h2 class="font-display text-xl sm:text-2xl font-bold text-amber-200">Our Services &amp; Pricing</h2>
-            <p class="text-sm text-slate-300">Christmas Blessings Card Maker provides personalised digital Christian Christmas greeting cards. Customers upload a photo, enter a name, choose a design and download the completed card as a PNG file after successful payment.</p>
+            <p class="text-sm text-slate-300">Create a personalized Christmas poster with your photo, name, and a warm seasonal greeting.</p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="rounded-2xl border border-amber-400/30 bg-slate-900/60 p-4">
-                    <h3 class="font-semibold text-amber-200">Standard Blessing Card</h3>
-                    <p class="text-2xl font-extrabold text-amber-300 mt-1">₹1</p>
-                    <p class="text-xs text-slate-300 mt-2">Personalised name and photo, classic golden frame, Christmas blessing and HD PNG download.</p>
+                    <h3 class="font-semibold text-amber-200">Standard Poster</h3>
+                    <p class="text-2xl font-extrabold text-amber-300 mt-1">₹5</p>
+                    <p class="text-xs text-slate-300 mt-2">Your photo and name, all 10 festive layouts, and an HD PNG download.</p>
                 </div>
                 <div class="rounded-2xl border border-amber-400/40 bg-slate-900/70 p-4">
-                    <h3 class="font-semibold text-amber-200">Deluxe Royal Blessing Card</h3>
-                    <p class="text-2xl font-extrabold text-yellow-300 mt-1">₹2</p>
-                    <p class="text-xs text-slate-300 mt-2">Personalised name and photo, royal golden frame, exclusive blessings and HD PNG download.</p>
+                    <h3 class="font-semibold text-amber-200">Deluxe Premium Poster</h3>
+                    <p class="text-2xl font-extrabold text-yellow-300 mt-1">₹10</p>
+                    <p class="text-xs text-slate-300 mt-2">Everything in Standard, plus a subtle gold frame on your chosen design.</p>
                 </div>
             </div>
             <p class="text-xs text-slate-400">Both are one-time digital purchases. No physical item is shipped and no recurring subscription is charged.</p>
@@ -302,7 +304,7 @@
 
         <section id="about-us" class="glass-card rounded-3xl p-6 sm:p-8 mt-5 space-y-2">
             <h2 class="font-display text-xl font-bold text-amber-200">About Us</h2>
-            <p class="text-sm text-slate-300">Christmas Blessings Card Maker is an online service for creating personalised digital Christmas blessing cards. Customers can customise a card with their name and photo and download the finished PNG design.</p>
+            <p class="text-sm text-slate-300">Christmas Poster Maker creates personalized holiday posters from a customer photo and name.</p>
         </section>
 
         <section id="contact-us" class="glass-card rounded-3xl p-6 sm:p-8 mt-5 space-y-2">
@@ -313,12 +315,12 @@
 
         <section id="terms" class="glass-card rounded-3xl p-6 sm:p-8 mt-5 space-y-2">
             <h2 class="font-display text-xl font-bold text-amber-200">Terms &amp; Conditions</h2>
-            <p class="text-sm text-slate-300">Customers must provide a name and an image they have the right to use. The service is for creating and downloading digital greeting cards only. The selected card is made available after the payment is successfully confirmed. Prices are shown in Indian Rupees (INR) and are one-time charges per card. Customers should check their selected card tier before paying.</p>
+            <p class="text-sm text-slate-300">Customers must provide a name and an image they have the right to use. The service is for creating and downloading digital greeting posters only. The selected poster is made available after the payment is successfully confirmed. Prices are shown in Indian Rupees (INR) and are one-time charges per poster. Customers should check their selected poster tier before paying.</p>
         </section>
 
         <section id="privacy" class="glass-card rounded-3xl p-6 sm:p-8 mt-5 space-y-2">
             <h2 class="font-display text-xl font-bold text-amber-200">Privacy Policy</h2>
-            <p class="text-sm text-slate-300">The name and photo supplied by a customer are used to personalise the requested greeting card. Payment processing is handled by Razorpay; we do not ask customers to share UPI PINs, card PINs or banking passwords with us. Customers should not upload images or personal information they are not authorised to use. For privacy-related questions, contact hr8690061@gmail.com.</p>
+            <p class="text-sm text-slate-300">The name and photo supplied by a customer are used to personalise the requested Christmas poster. Payment processing is handled by Razorpay; we do not ask customers to share UPI PINs, card PINs or banking passwords with us. Customers should not upload images or personal information they are not authorised to use. For privacy-related questions, contact hr8690061@gmail.com.</p>
         </section>
 
         <section id="refund-policy" class="glass-card rounded-3xl p-6 sm:p-8 mt-5 space-y-2">
@@ -346,7 +348,7 @@
                     <span id="logTotalAmount" class="text-2xl font-extrabold text-emerald-400">₹0</span>
                 </div>
                 <div class="text-right">
-                    <span class="block text-xs text-slate-400">Total Cards</span>
+                    <span class="block text-xs text-slate-400">Total Posters</span>
                     <span id="logTotalCount" class="text-2xl font-extrabold text-amber-300">0</span>
                 </div>
             </div>
@@ -376,93 +378,147 @@
                ================================================================= */
             const STORAGE_KEY = 'christmas_blessing_payments_v1';
 
-            // 5 Standard Christmas Blessings (₹1)
-            const STANDARD_BLESSINGS = [
-                {
-                    text: 'May the light of Christ shine brightly upon your home, bringing peace, warmth, and endless joy this Christmas.',
-                    verse: 'John 8:12'
+            const TEMPLATES = {
+                wreath: {
+                    label: 'Evergreen Wreath',
+                    layout: 'wreath',
+                    bgTop: '#f8f3e8',
+                    bgBottom: '#e9e2d4',
+                    accent: '#a52a1b',
+                    accentLight: '#c7a24a',
+                    foliage: '#777d5d',
+                    foliageLight: '#a4a481',
+                    text: '#554b3d',
+                    photo: { x: 240, y: 325, w: 600, h: 490, shape: 'rect' },
+                    copy: { title: 'Merry Christmas', wish: 'Wishing you a season filled with joy, love, and laughter.', titleY: 920, nameY: 976, bodyY: 1035, width: 860 }
                 },
-                {
-                    text: 'Wishing you a blessed Christmas filled with the love of Jesus, laughter with family, and hope for the New Year.',
-                    verse: 'Luke 2:14'
+                fireplace: {
+                    label: 'Cozy Fireplace',
+                    layout: 'fireplace',
+                    bgTop: '#f7f2e7',
+                    bgBottom: '#e5d8c3',
+                    accent: '#8f6633',
+                    accentLight: '#d1ad5d',
+                    foliage: '#53664a',
+                    foliageLight: '#869072',
+                    text: '#493b30',
+                    photo: { x: 250, y: 330, w: 580, h: 480, shape: 'rounded' },
+                    copy: { title: 'Warm Christmas Wishes', wish: 'May your home be warm and your holidays full of cheer.', titleY: 910, nameY: 965, bodyY: 1025, width: 850 }
                 },
-                {
-                    text: 'May the miracle of Bethlehem fill your heart with faith, grace, and sweet moments that last forever.',
-                    verse: 'Matthew 1:23'
+                snowglobe: {
+                    label: 'Snow Globe',
+                    layout: 'snowglobe',
+                    bgTop: '#e9f7fb',
+                    bgBottom: '#b8dce8',
+                    accent: '#4d91a5',
+                    accentLight: '#ffffff',
+                    foliage: '#73939a',
+                    foliageLight: '#a8ccd3',
+                    text: '#244c5b',
+                    photo: { x: 315, y: 310, w: 450, h: 450, shape: 'circle' },
+                    copy: { title: "Season's Greetings", wish: 'Sending warm wishes for a peaceful and joyful Christmas.', titleY: 945, nameY: 995, bodyY: 1050, width: 840 }
                 },
-                {
-                    text: 'Rejoice! For unto us a Savior is born. May God bless you abundantly with health, peace, and happiness.',
-                    verse: 'Isaiah 9:6'
+                candy: {
+                    label: 'Candy Cane',
+                    layout: 'candy',
+                    bgTop: '#fff8ed',
+                    bgBottom: '#f4e3d2',
+                    accent: '#b52020',
+                    accentLight: '#f4d28a',
+                    foliage: '#45734d',
+                    foliageLight: '#80a26b',
+                    text: '#65312b',
+                    photo: { x: 240, y: 315, w: 600, h: 510, shape: 'rounded' },
+                    copy: { title: 'Merry & Bright', wish: 'Hope your Christmas is merry, bright, and full of sweet moments.', titleY: 920, nameY: 975, bodyY: 1035, width: 850 }
                 },
-                {
-                    text: 'May the Star of Bethlehem guide your steps every day and surround your loved ones with heavenly comfort.',
-                    verse: 'Matthew 2:10'
-                }
-            ];
-
-            // 5 Exclusive Deluxe Royal Blessings (₹2)
-            const DELUXE_BLESSINGS = [
-                {
-                    text: 'May the Lord Jesus crown your year with His abundant grace, shield your family in His divine light, and bless every dream in your heart.',
-                    verse: 'Numbers 6:24-26'
+                nordic: {
+                    label: 'Nordic Winter',
+                    layout: 'nordic',
+                    bgTop: '#f8f8f2',
+                    bgBottom: '#e5eee7',
+                    accent: '#a8302a',
+                    accentLight: '#496b57',
+                    foliage: '#5e7864',
+                    foliageLight: '#91a58d',
+                    text: '#34483a',
+                    photo: { x: 270, y: 250, w: 540, h: 610, shape: 'rect' },
+                    copy: { title: 'Peace, Love & Christmas', wish: 'Wishing you a wonderful Christmas and a happy New Year.', titleY: 945, nameY: 995, bodyY: 1050, width: 840 }
                 },
-                {
-                    text: 'From the manger in Bethlehem to the throne of grace, may Christ’s eternal peace reign in your home today and always.',
-                    verse: '2 Thessalonians 3:16'
+                ornament: {
+                    label: 'Golden Ornament',
+                    layout: 'ornament',
+                    bgTop: '#123d31',
+                    bgBottom: '#071e19',
+                    accent: '#d6ad50',
+                    accentLight: '#f3e1a2',
+                    foliage: '#426f54',
+                    foliageLight: '#6f936c',
+                    text: '#f9f0d7',
+                    photo: { x: 310, y: 300, w: 460, h: 460, shape: 'circle' },
+                    copy: { title: 'Christmas Joy', wish: 'May your holidays shine with joy and special memories.', titleY: 925, nameY: 980, bodyY: 1035, width: 840 }
                 },
-                {
-                    text: 'May angels sing over your household this Christmas, and may the glorious presence of Jesus fill your life with miracles and joy.',
-                    verse: 'Luke 2:10-11'
+                gingerbread: {
+                    label: 'Gingerbread',
+                    layout: 'gingerbread',
+                    bgTop: '#f5e2c4',
+                    bgBottom: '#e8c99e',
+                    accent: '#8e4d2e',
+                    accentLight: '#fff8e9',
+                    foliage: '#63794c',
+                    foliageLight: '#9a9b65',
+                    text: '#573321',
+                    photo: { x: 250, y: 310, w: 580, h: 500, shape: 'rounded' },
+                    copy: { title: 'Sweet Christmas Wishes', wish: 'Wishing you a sweet Christmas and a New Year full of happiness.', titleY: 920, nameY: 975, bodyY: 1035, width: 850 }
                 },
-                {
-                    text: 'You are deeply loved and wonderfully blessed. May the Heavenly Father pour out immeasurable joy, strength, and prosperity upon you.',
-                    verse: 'Jeremiah 29:11'
+                postcard: {
+                    label: 'Christmas Postcard',
+                    layout: 'postcard',
+                    bgTop: '#f7f0df',
+                    bgBottom: '#e8dcc5',
+                    accent: '#a6332a',
+                    accentLight: '#557767',
+                    foliage: '#5a7867',
+                    foliageLight: '#9ba98b',
+                    text: '#413d36',
+                    photo: { x: 65, y: 270, w: 560, h: 735, shape: 'rect' },
+                    copy: { title: 'Holiday Greetings', wish: 'Sending love and warm Christmas wishes to you.', titleY: 370, nameY: 520, bodyY: 585, width: 330, align: 'left', x: 700 }
                 },
-                {
-                    text: 'As we celebrate the birth of our King, may His radiant love illuminate your path and turn every tomorrow into a testimony of grace.',
-                    verse: 'Psalm 65:11'
-                }
-            ];
-
-            // Card Color Themes
-            const THEMES = {
-                gold: {
-                    bgTop: '#0f172a',
-                    bgMid: '#1e1b4b',
-                    bgBot: '#090d1f',
-                    accent: '#fbbf24',
-                    accentLight: '#fef08a',
-                    glow: 'rgba(251, 191, 36, 0.35)',
-                    treeColor: '#0c1a2e'
+                aurora: {
+                    label: 'Northern Lights',
+                    layout: 'aurora',
+                    bgTop: '#081c39',
+                    bgBottom: '#123b49',
+                    accent: '#a5e5c4',
+                    accentLight: '#f7df9c',
+                    foliage: '#5cb99a',
+                    foliageLight: '#89d4b8',
+                    text: '#f2f6ec',
+                    photo: { x: 250, y: 295, w: 580, h: 520, shape: 'rounded' },
+                    copy: { title: 'Magical Christmas', wish: 'May the magic of Christmas bring joy to your home.', titleY: 920, nameY: 975, bodyY: 1035, width: 850 }
                 },
-                bethlehem: {
-                    bgTop: '#020617',
-                    bgMid: '#0c4a6e',
-                    bgBot: '#082f49',
-                    accent: '#e0f2fe',
-                    accentLight: '#fde68a',
-                    glow: 'rgba(56, 189, 248, 0.32)',
-                    treeColor: '#051c2c'
-                },
-                crimson: {
-                    bgTop: '#2b0612',
-                    bgMid: '#7f1d1d',
-                    bgBot: '#3b0a14',
-                    accent: '#fbbf24',
-                    accentLight: '#fef3c7',
-                    glow: 'rgba(251, 191, 36, 0.38)',
-                    treeColor: '#1f060c'
+                polaroid: {
+                    label: 'Family Polaroid',
+                    layout: 'polaroid',
+                    bgTop: '#e6efe6',
+                    bgBottom: '#d0dfd2',
+                    accent: '#a42e24',
+                    accentLight: '#cfad5c',
+                    foliage: '#5f765c',
+                    foliageLight: '#9eae8d',
+                    text: '#493b34',
+                    photo: { x: 285, y: 265, w: 510, h: 590, shape: 'rect' },
+                    copy: { title: 'Merry Christmas', wish: 'Wishing you precious moments with the people you love.', titleY: 930, nameY: 985, bodyY: 1040, width: 840 }
                 }
             };
+
+            const TIER_PRICES = { standard: 5, deluxe: 10 };
 
             const state = {
                 userName: '',
                 photoImage: null,
-                tier: 'deluxe', // 'standard' (₹1) or 'deluxe' (₹2)
-                amount: 2,
-                theme: 'gold',
-                blessingIndex: 0,
-                currentBlessing: DELUXE_BLESSINGS[0],
+                tier: 'deluxe',
+                amount: TIER_PRICES.deluxe,
+                template: 'wreath',
                 clearLogArmed: false,
                 paying: false
             };
@@ -495,12 +551,12 @@
             const payLabelBusy = document.getElementById('payLabelBusy');
             const payBtnArrow = document.getElementById('payBtnArrow');
             const paySpinner = document.getElementById('paySpinner');
+            const developerPreviewBtn = document.getElementById('developerPreviewBtn');
 
             // Result Card elements
             const resultTierBadge = document.getElementById('resultTierBadge');
-            const shuffleBlessingBtn = document.getElementById('shuffleBlessingBtn');
-            const themeButtons = document.querySelectorAll('.theme-btn');
-            const blessingCanvas = document.getElementById('blessingCanvas');
+            const templateButtons = document.querySelectorAll('.template-btn');
+            const posterCanvas = document.getElementById('posterCanvas');
             const downloadCardBtn = document.getElementById('downloadCardBtn');
             const createAnotherBtn = document.getElementById('createAnotherBtn');
 
@@ -669,7 +725,7 @@
                ================================================================= */
             function selectTier(tier) {
                 state.tier = tier;
-                state.amount = tier === 'deluxe' ? 2 : 1;
+                state.amount = TIER_PRICES[tier];
                 btnAmountLabel.textContent = '₹' + state.amount;
 
                 if (tier === 'standard') {
@@ -688,25 +744,6 @@
             tierDeluxeBtn.addEventListener('click', function () {
                 selectTier('deluxe');
             });
-
-            /* =================================================================
-               RANDOM BLESSING PICKER
-               ================================================================= */
-            function getBlessingPool() {
-                return state.tier === 'deluxe'
-                    ? DELUXE_BLESSINGS.concat(STANDARD_BLESSINGS)
-                    : STANDARD_BLESSINGS;
-            }
-
-            function pickRandomBlessing(avoidCurrent) {
-                const pool = getBlessingPool();
-                let nextIndex = Math.floor(Math.random() * pool.length);
-                if (avoidCurrent && pool.length > 1 && nextIndex === state.blessingIndex) {
-                    nextIndex = (nextIndex + 1) % pool.length;
-                }
-                state.blessingIndex = nextIndex;
-                state.currentBlessing = pool[nextIndex];
-            }
 
             /* =================================================================
                RAZORPAY PAYMENT FLOW
@@ -741,11 +778,15 @@
                         headers: { 'Content-Type': 'application/json' },
                         body: JSON.stringify({ tier: state.tier })
                     });
-                    if (!res.ok) throw new Error('Order request failed');
-                    order = await res.json();
+                    const response = await res.json();
+                    if (!res.ok || !response || !response.id) {
+                        throw new Error(response && response.error ? response.error : 'Order request failed.');
+                    }
+                    order = response;
                 } catch (err) {
                     setPayLoading(false);
-                    showToast('Could not start payment. Is the server running?', 'error');
+                    console.error('Could not create Razorpay order:', err);
+                    showToast('Payment service unavailable. Check that Netlify Functions are deployed and Razorpay environment variables are set.', 'error');
                     return;
                 }
 
@@ -754,8 +795,8 @@
                     amount: order.amount,
                     currency: order.currency,
                     order_id: order.id,
-                    name: 'Christmas Blessings Card',
-                    description: state.tier === 'deluxe' ? 'Deluxe Royal Blessing Card' : 'Standard Blessing Card',
+                    name: 'Christmas Poster',
+                    description: state.tier === 'deluxe' ? 'Deluxe Christmas Poster' : 'Standard Christmas Poster',
                     theme: { color: '#f59e0b' },
                     prefill: { name: state.userName },
                     modal: {
@@ -785,16 +826,15 @@
 
                                 savePaymentRecord({
                                     name: state.userName,
-                                    tier: state.tier === 'deluxe' ? 'Deluxe Royal' : 'Standard',
+                                    tier: state.tier === 'deluxe' ? 'Deluxe Premium' : 'Standard',
                                     amount: state.amount,
                                     utr: response.razorpay_payment_id,
                                     timestamp: new Date().toLocaleString('en-IN')
                                 });
 
                                 setPayLoading(false);
-                                pickRandomBlessing(false);
                                 showResultSection();
-                                showToast('Payment verified! Your Christmas Blessing Card is ready.', 'success');
+                                showToast('Payment verified! Your Christmas poster is ready.', 'success');
                             } else {
                                 setPayLoading(false);
                                 showToast('Payment could not be verified. If money was deducted, contact support.', 'error');
@@ -836,6 +876,25 @@
                 state.userName = name;
                 startRazorpayPayment();
             });
+
+            if (window.location.protocol === 'file:') {
+                developerPreviewBtn.classList.remove('hidden');
+                developerPreviewBtn.addEventListener('click', function () {
+                    const name = userNameInput.value.trim();
+                    if (!state.photoImage) {
+                        showToast('Upload a photo to preview the poster layouts.', 'error');
+                        return;
+                    }
+                    if (!name) {
+                        showToast('Enter a name to preview the poster layouts.', 'error');
+                        userNameInput.focus();
+                        return;
+                    }
+
+                    state.userName = name;
+                    showResultSection(true);
+                });
+            }
 
             /* =================================================================
                LOCAL PAYMENT TRACKER (localStorage)
@@ -936,21 +995,24 @@
             });
 
             /* =================================================================
-               HIGH-RESOLUTION CHRISTMAS BLESSING CARD GENERATOR (1080x1350)
+               HIGH-RESOLUTION CHRISTMAS POSTER GENERATOR (1080x1350)
                ================================================================= */
-            function showResultSection() {
+            function showResultSection(isDeveloperPreview) {
                 formSection.classList.add('hidden');
                 resultSection.classList.remove('hidden');
 
-                if (state.tier === 'deluxe') {
-                    resultTierBadge.textContent = '✦ Deluxe Royal Blessing Unlocked (₹2)';
+                if (isDeveloperPreview) {
+                    resultTierBadge.textContent = 'Developer layout preview - no payment';
+                    resultTierBadge.className = 'inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-violet-400/20 text-violet-200 border border-violet-400/40 mb-2';
+                } else if (state.tier === 'deluxe') {
+                    resultTierBadge.textContent = '✦ Deluxe Premium Poster Unlocked (₹10)';
                     resultTierBadge.className = 'inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/50 mb-2';
                 } else {
-                    resultTierBadge.textContent = '✓ Standard Blessing Unlocked (₹1)';
+                    resultTierBadge.textContent = '✓ Standard Poster Unlocked (₹5)';
                     resultTierBadge.className = 'inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-sky-400/20 text-sky-200 border border-sky-400/40 mb-2';
                 }
 
-                renderBlessingCard();
+                renderPoster();
                 resultSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }
 
@@ -970,145 +1032,6 @@
                 ctx.closePath();
                 ctx.fillStyle = color;
                 ctx.fill();
-                ctx.restore();
-            }
-
-            function drawDove(ctx, x, y, scale, flipX, color) {
-                ctx.save();
-                ctx.translate(x, y);
-                ctx.scale(flipX ? -scale : scale, scale);
-                ctx.fillStyle = color;
-                ctx.shadowColor = 'rgba(255, 255, 255, 0.7)';
-                ctx.shadowBlur = 14;
-
-                // Stylized soaring white dove
-                ctx.beginPath();
-                ctx.moveTo(0, 0);
-                ctx.quadraticCurveTo(-28, -34, -62, -26);
-                ctx.quadraticCurveTo(-36, -8, -16, 4);
-                ctx.quadraticCurveTo(-40, 14, -52, 30);
-                ctx.quadraticCurveTo(-20, 22, 6, 14);
-                ctx.quadraticCurveTo(28, 12, 44, -4);
-                ctx.quadraticCurveTo(26, -6, 14, -2);
-                ctx.quadraticCurveTo(26, -24, 10, -40);
-                ctx.quadraticCurveTo(6, -16, 0, 0);
-                ctx.closePath();
-                ctx.fill();
-                ctx.restore();
-            }
-
-            function drawGlowingJesusBackdrop(ctx, cx, cy, isDeluxe, theme) {
-                ctx.save();
-
-                // Heavenly light beams radiating behind Jesus
-                const rayCount = isDeluxe ? 24 : 14;
-                for (let i = 0; i < rayCount; i++) {
-                    const angle = (i / rayCount) * Math.PI * 2;
-                    ctx.save();
-                    ctx.translate(cx, cy);
-                    ctx.rotate(angle);
-                    const grad = ctx.createLinearGradient(0, 0, 0, isDeluxe ? 520 : 380);
-                    grad.addColorStop(0, isDeluxe ? 'rgba(254, 240, 138, 0.28)' : 'rgba(254, 240, 138, 0.16)');
-                    grad.addColorStop(1, 'rgba(254, 240, 138, 0)');
-                    ctx.fillStyle = grad;
-                    ctx.beginPath();
-                    ctx.moveTo(-14, 0);
-                    ctx.lineTo(14, 0);
-                    ctx.lineTo(36, isDeluxe ? 520 : 380);
-                    ctx.lineTo(-36, isDeluxe ? 520 : 380);
-                    ctx.closePath();
-                    ctx.fill();
-                    ctx.restore();
-                }
-
-                // Radiant Divine Halo
-                const haloGrad = ctx.createRadialGradient(cx, cy, 20, cx, cy, isDeluxe ? 260 : 200);
-                haloGrad.addColorStop(0, 'rgba(255, 251, 235, 0.72)');
-                haloGrad.addColorStop(0.4, theme.glow);
-                haloGrad.addColorStop(1, 'rgba(251, 191, 36, 0)');
-                ctx.fillStyle = haloGrad;
-                ctx.beginPath();
-                ctx.arc(cx, cy, isDeluxe ? 260 : 200, 0, Math.PI * 2);
-                ctx.fill();
-
-                // Subtle Cross of Light above halo
-                ctx.save();
-                ctx.shadowColor = '#fde047';
-                ctx.shadowBlur = 24;
-                ctx.fillStyle = 'rgba(254, 249, 195, 0.85)';
-                ctx.fillRect(cx - 5, cy - 175, 10, 95);
-                ctx.fillRect(cx - 32, cy - 148, 64, 10);
-                ctx.restore();
-
-                // Serene Silhouette of Jesus with outstretched blessing arms
-                ctx.save();
-                ctx.fillStyle = 'rgba(254, 243, 199, 0.28)';
-                ctx.shadowColor = 'rgba(253, 224, 71, 0.55)';
-                ctx.shadowBlur = 22;
-
-                // Head
-                ctx.beginPath();
-                ctx.arc(cx, cy - 38, 34, 0, Math.PI * 2);
-                ctx.fill();
-
-                // Flowing hair & shoulders/robe
-                ctx.beginPath();
-                ctx.moveTo(cx - 34, cy - 30);
-                ctx.quadraticCurveTo(cx - 46, cy + 12, cx - 32, cy + 36);
-                ctx.quadraticCurveTo(cx - 125, cy + 56, cx - 195, cy + 20);
-                ctx.quadraticCurveTo(cx - 170, cy + 75, cx - 88, cy + 92);
-                ctx.lineTo(cx - 110, cy + 250);
-                ctx.lineTo(cx + 110, cy + 250);
-                ctx.lineTo(cx + 88, cy + 92);
-                ctx.quadraticCurveTo(cx + 170, cy + 75, cx + 195, cy + 20);
-                ctx.quadraticCurveTo(cx + 125, cy + 56, cx + 32, cy + 36);
-                ctx.quadraticCurveTo(cx + 46, cy + 12, cx + 34, cy - 30);
-                ctx.closePath();
-                ctx.fill();
-                ctx.restore();
-
-                // Extra Deluxe golden halo ring
-                if (isDeluxe) {
-                    ctx.save();
-                    ctx.strokeStyle = 'rgba(254, 240, 138, 0.65)';
-                    ctx.lineWidth = 3;
-                    ctx.setLineDash([10, 8]);
-                    ctx.beginPath();
-                    ctx.arc(cx, cy - 38, 62, 0, Math.PI * 2);
-                    ctx.stroke();
-                    ctx.restore();
-                }
-
-                ctx.restore();
-            }
-
-            function drawPineTrees(ctx, width, height, color) {
-                ctx.save();
-                ctx.fillStyle = color;
-                const treePositions = [
-                    { x: 70, scale: 1.15 },
-                    { x: 185, scale: 0.85 },
-                    { x: 295, scale: 0.65 },
-                    { x: width - 295, scale: 0.65 },
-                    { x: width - 185, scale: 0.85 },
-                    { x: width - 70, scale: 1.15 }
-                ];
-
-                treePositions.forEach(function (t) {
-                    const base = height;
-                    const s = t.scale;
-                    for (let tier = 0; tier < 3; tier++) {
-                        const yBot = base - tier * 52 * s;
-                        const yTop = yBot - 95 * s;
-                        const halfW = (78 - tier * 16) * s;
-                        ctx.beginPath();
-                        ctx.moveTo(t.x, yTop);
-                        ctx.lineTo(t.x - halfW, yBot);
-                        ctx.lineTo(t.x + halfW, yBot);
-                        ctx.closePath();
-                        ctx.fill();
-                    }
-                });
                 ctx.restore();
             }
 
@@ -1134,222 +1057,300 @@
                 return currentY;
             }
 
-            function renderBlessingCard() {
-                const W = 1080;
-                const H = 1350;
-                blessingCanvas.width = W;
-                blessingCanvas.height = H;
-                const ctx = blessingCanvas.getContext('2d');
-                if (!ctx) return;
+            function roundedRectPath(ctx, x, y, width, height, radius) {
+                const r = Math.min(radius, width / 2, height / 2);
+                ctx.beginPath();
+                ctx.moveTo(x + r, y);
+                ctx.arcTo(x + width, y, x + width, y + height, r);
+                ctx.arcTo(x + width, y + height, x, y + height, r);
+                ctx.arcTo(x, y + height, x, y, r);
+                ctx.arcTo(x, y, x + width, y, r);
+                ctx.closePath();
+            }
 
-                const theme = THEMES[state.theme] || THEMES.gold;
-                const isDeluxe = state.tier === 'deluxe';
+            function drawPhoto(ctx, image, photo) {
+                if (!image) return;
+                const { x, y, w, h, shape } = photo;
+                ctx.save();
+                ctx.beginPath();
+                if (shape === 'circle') {
+                    ctx.arc(x + w / 2, y + h / 2, Math.min(w, h) / 2, 0, Math.PI * 2);
+                } else if (shape === 'rounded') {
+                    roundedRectPath(ctx, x, y, w, h, 36);
+                } else {
+                    ctx.rect(x, y, w, h);
+                }
+                ctx.clip();
 
-                // 1. Rich Background Gradient
-                const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
-                bgGrad.addColorStop(0, theme.bgTop);
-                bgGrad.addColorStop(0.5, theme.bgMid);
-                bgGrad.addColorStop(1, theme.bgBot);
-                ctx.fillStyle = bgGrad;
-                ctx.fillRect(0, 0, W, H);
+                const scale = Math.max(w / image.width, h / image.height);
+                const drawW = image.width * scale;
+                const drawH = image.height * scale;
+                ctx.drawImage(image, x + (w - drawW) / 2, y + (h - drawH) / 2, drawW, drawH);
+                ctx.restore();
 
-                // 2. Twinkling Starfield & Bokeh
-                for (let i = 0; i < (isDeluxe ? 110 : 65); i++) {
-                    const sx = ((i * 197) % W);
-                    const sy = ((i * 311) % (H - 180));
-                    const sr = (i % 4 === 0) ? 3.2 : 1.6;
-                    ctx.fillStyle = i % 3 === 0 ? 'rgba(254, 240, 138, 0.7)' : 'rgba(255, 255, 255, 0.55)';
+                ctx.save();
+                ctx.strokeStyle = photo.shape === 'circle' ? '#f5d992' : 'rgba(255,255,255,0.82)';
+                ctx.lineWidth = 8;
+                if (shape === 'circle') {
                     ctx.beginPath();
-                    ctx.arc(sx, sy, sr, 0, Math.PI * 2);
-                    ctx.fill();
+                    ctx.arc(x + w / 2, y + h / 2, Math.min(w, h) / 2 + 5, 0, Math.PI * 2);
+                    ctx.stroke();
+                } else if (shape === 'rounded') {
+                    roundedRectPath(ctx, x - 4, y - 4, w + 8, h + 8, 40);
+                    ctx.stroke();
+                } else {
+                    ctx.strokeRect(x - 4, y - 4, w + 8, h + 8);
                 }
-
-                if (isDeluxe) {
-                    // Extra warm golden bokeh orbs for Deluxe
-                    for (let b = 0; b < 18; b++) {
-                        const bx = ((b * 239 + 80) % W);
-                        const by = ((b * 173 + 90) % H);
-                        const br = 24 + (b % 4) * 18;
-                        const bGrad = ctx.createRadialGradient(bx, by, 0, bx, by, br);
-                        bGrad.addColorStop(0, 'rgba(253, 224, 71, 0.16)');
-                        bGrad.addColorStop(1, 'rgba(253, 224, 71, 0)');
-                        ctx.fillStyle = bGrad;
-                        ctx.beginPath();
-                        ctx.arc(bx, by, br, 0, Math.PI * 2);
-                        ctx.fill();
-                    }
-                }
-
-                // 3. Glowing Jesus Christ Backdrop & Light Rays
-                drawGlowingJesusBackdrop(ctx, W / 2, 330, isDeluxe, theme);
-
-                // 4. Star of Bethlehem at Top
-                ctx.save();
-                ctx.shadowColor = '#fde047';
-                ctx.shadowBlur = 30;
-                drawStar(ctx, W / 2, 96, 8, isDeluxe ? 48 : 36, isDeluxe ? 14 : 11, '#fef08a');
-                ctx.restore();
-
-                // 5. Deluxe White Doves of Peace
-                if (isDeluxe) {
-                    drawDove(ctx, 210, 265, 1.05, false, 'rgba(255, 255, 255, 0.85)');
-                    drawDove(ctx, W - 210, 265, 1.05, true, 'rgba(255, 255, 255, 0.85)');
-                }
-
-                // 6. Pine Trees & Soft Snowdrift at Bottom
-                drawPineTrees(ctx, W, H, theme.treeColor);
-
-                // 7. Ornate Outer Border Frame
-                ctx.save();
-                ctx.strokeStyle = theme.accent;
-                ctx.lineWidth = isDeluxe ? 6 : 4;
-                ctx.strokeRect(36, 36, W - 72, H - 72);
-
-                ctx.strokeStyle = 'rgba(254, 240, 138, 0.45)';
-                ctx.lineWidth = 2;
-                ctx.strokeRect(52, 52, W - 104, H - 104);
-
-                // Corner Stars
-                const corners = [
-                    [62, 62], [W - 62, 62], [62, H - 62], [W - 62, H - 62]
-                ];
-                corners.forEach(function (c) {
-                    drawStar(ctx, c[0], c[1], 4, 16, 5, theme.accentLight);
-                });
-                ctx.restore();
-
-                // 8. User Photo in Ornate Circular Golden Frame
-                const photoCx = W / 2;
-                const photoCy = 575;
-                const photoR = isDeluxe ? 196 : 185;
-
-                // Outer golden glow behind photo
-                const pGlow = ctx.createRadialGradient(photoCx, photoCy, photoR - 10, photoCx, photoCy, photoR + 55);
-                pGlow.addColorStop(0, isDeluxe ? 'rgba(253, 224, 71, 0.55)' : 'rgba(251, 191, 36, 0.35)');
-                pGlow.addColorStop(1, 'rgba(251, 191, 36, 0)');
-                ctx.fillStyle = pGlow;
-                ctx.beginPath();
-                ctx.arc(photoCx, photoCy, photoR + 55, 0, Math.PI * 2);
-                ctx.fill();
-
-                // Draw center-cropped circular photo
-                if (state.photoImage) {
-                    ctx.save();
-                    ctx.beginPath();
-                    ctx.arc(photoCx, photoCy, photoR, 0, Math.PI * 2);
-                    ctx.closePath();
-                    ctx.clip();
-
-                    const img = state.photoImage;
-                    const imgRatio = img.width / img.height;
-                    let drawW = photoR * 2;
-                    let drawH = photoR * 2;
-                    if (imgRatio > 1) {
-                        drawW = drawH * imgRatio;
-                    } else {
-                        drawH = drawW / imgRatio;
-                    }
-                    ctx.drawImage(img, photoCx - drawW / 2, photoCy - drawH / 2, drawW, drawH);
-                    ctx.restore();
-                }
-
-                // Ornate Frame Rings
-                ctx.save();
-                ctx.strokeStyle = '#fbbf24';
-                ctx.lineWidth = isDeluxe ? 12 : 9;
-                ctx.beginPath();
-                ctx.arc(photoCx, photoCy, photoR + 4, 0, Math.PI * 2);
-                ctx.stroke();
-
-                ctx.strokeStyle = '#fef08a';
-                ctx.lineWidth = 3;
-                ctx.beginPath();
-                ctx.arc(photoCx, photoCy, photoR + 18, 0, Math.PI * 2);
-                ctx.stroke();
-
-                if (isDeluxe) {
-                    // Decorative golden pearls around Deluxe frame
-                    const pearlCount = 36;
-                    for (let p = 0; p < pearlCount; p++) {
-                        const a = (p / pearlCount) * Math.PI * 2;
-                        const px = photoCx + Math.cos(a) * (photoR + 28);
-                        const py = photoCy + Math.sin(a) * (photoR + 28);
-                        ctx.fillStyle = p % 2 === 0 ? '#fef08a' : '#f59e0b';
-                        ctx.beginPath();
-                        ctx.arc(px, py, p % 2 === 0 ? 5 : 3, 0, Math.PI * 2);
-                        ctx.fill();
-                    }
-                }
-                ctx.restore();
-
-                // 9. Typography: Greeting, Name, Blessing & Scripture
-                ctx.save();
-                ctx.textAlign = 'center';
-
-                // Subtitle
-                ctx.font = '700 32px Cinzel, serif';
-                ctx.fillStyle = theme.accentLight;
-                ctx.fillText(isDeluxe ? '✦ ROYAL CHRISTMAS BLESSINGS ✦' : 'MERRY CHRISTMAS', W / 2, 860);
-
-                // Personalized Name
-                ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
-                ctx.shadowBlur = 14;
-                ctx.font = '700 66px "Playfair Display", serif';
-                ctx.fillStyle = '#ffffff';
-                ctx.fillText(state.userName, W / 2, 945);
-                ctx.shadowBlur = 0;
-
-                // Decorative Divider
-                ctx.strokeStyle = theme.accent;
-                ctx.lineWidth = 2.5;
-                ctx.beginPath();
-                ctx.moveTo(W / 2 - 170, 982);
-                ctx.lineTo(W / 2 + 170, 982);
-                ctx.stroke();
-                drawStar(ctx, W / 2, 982, 4, 14, 5, '#fef08a');
-
-                // Random Christian Blessing Text
-                ctx.font = 'italic 500 33px "Playfair Display", serif';
-                ctx.fillStyle = 'rgba(248, 250, 252, 0.94)';
-                const endY = wrapText(ctx, '“' + state.currentBlessing.text + '”', W / 2, 1046, 840, 48);
-
-                // Bible Verse Reference
-                ctx.font = '700 26px Cinzel, serif';
-                ctx.fillStyle = theme.accent;
-                ctx.fillText('— ' + state.currentBlessing.verse + ' —', W / 2, endY + 56);
-
-                // Footer Badge
-                ctx.font = '600 20px Inter, sans-serif';
-                ctx.fillStyle = 'rgba(254, 240, 138, 0.75)';
-                ctx.fillText(
-                    isDeluxe ? 'GOD BLESS YOU • DELUXE EDITION' : 'GOD BLESS YOU & YOUR FAMILY',
-                    W / 2,
-                    H - 82
-                );
                 ctx.restore();
             }
 
-            /* =================================================================
-               RESULT CONTROLS (Shuffle, Theme, Download, Reset)
-               ================================================================= */
-            shuffleBlessingBtn.addEventListener('click', function () {
-                pickRandomBlessing(true);
-                renderBlessingCard();
-                showToast('New random blessing applied!', 'success');
-            });
+            function drawLeafWreath(ctx, cx, cy, rx, ry, color, lightColor) {
+                for (let i = 0; i < 44; i++) {
+                    const angle = (i / 44) * Math.PI * 2;
+                    const x = cx + Math.cos(angle) * rx;
+                    const y = cy + Math.sin(angle) * ry;
+                    ctx.save();
+                    ctx.translate(x, y);
+                    ctx.rotate(angle + Math.PI / 2);
+                    ctx.fillStyle = i % 3 === 0 ? lightColor : color;
+                    ctx.beginPath();
+                    ctx.ellipse(0, -13, 9, 20, 0, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                }
+            }
 
-            themeButtons.forEach(function (btn) {
-                btn.addEventListener('click', function () {
-                    const selected = btn.getAttribute('data-theme');
-                    if (!THEMES[selected]) return;
-                    state.theme = selected;
+            function drawTemplateArtwork(ctx, template) {
+                const { layout, accent, accentLight, foliage, foliageLight, text } = template;
+                ctx.save();
 
-                    themeButtons.forEach(function (b) {
-                        b.className = 'theme-btn px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 hover:border-amber-400/60 transition';
+                drawStar(ctx, 540, 105, 8, 26, 10, accentLight);
+
+                if (layout === 'wreath') {
+                    drawLeafWreath(ctx, 540, 570, 335, 275, foliage, foliageLight);
+                    ctx.fillStyle = accent;
+                    ctx.beginPath();
+                    ctx.ellipse(540, 287, 36, 20, -0.5, 0, Math.PI * 2);
+                    ctx.ellipse(540, 287, 36, 20, 0.5, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.fillRect(534, 277, 12, 35);
+                    [[290, 485], [790, 650], [380, 815], [700, 340]].forEach(function (point) {
+                        ctx.fillStyle = accentLight;
+                        ctx.beginPath();
+                        ctx.arc(point[0], point[1], 13, 0, Math.PI * 2);
+                        ctx.fill();
+                        ctx.strokeStyle = 'rgba(255,255,255,.7)';
+                        ctx.lineWidth = 3;
+                        ctx.stroke();
                     });
-                    btn.className = 'theme-btn px-3.5 py-2 rounded-xl text-xs font-semibold border border-amber-400 bg-amber-500/25 text-amber-200 transition';
+                } else if (layout === 'fireplace') {
+                    ctx.fillStyle = accent;
+                    ctx.fillRect(175, 270, 730, 28);
+                    ctx.fillRect(220, 810, 640, 32);
+                    ctx.strokeStyle = accentLight;
+                    ctx.lineWidth = 4;
+                    ctx.strokeRect(220, 290, 640, 520);
+                    for (let i = 0; i < 7; i++) {
+                        ctx.fillStyle = i % 2 ? '#f0b65a' : '#db7441';
+                        ctx.beginPath();
+                        ctx.ellipse(365 + i * 58, 277, 7, 7, 0, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                } else if (layout === 'snowglobe') {
+                    ctx.strokeStyle = 'rgba(255,255,255,.78)';
+                    ctx.lineWidth = 16;
+                    ctx.beginPath();
+                    ctx.arc(540, 540, 310, 0, Math.PI * 2);
+                    ctx.stroke();
+                    ctx.fillStyle = 'rgba(255,255,255,.7)';
+                    [[290,430,5],[760,400,7],[305,645,6],[775,620,5],[430,265,5],[675,280,4]].forEach(function (dot) {
+                        ctx.beginPath();
+                        ctx.arc(dot[0], dot[1], dot[2], 0, Math.PI * 2);
+                        ctx.fill();
+                    });
+                    ctx.fillStyle = accent;
+                    roundedRectPath(ctx, 395, 840, 290, 42, 16);
+                    ctx.fill();
+                    ctx.fillRect(435, 878, 210, 24);
+                } else if (layout === 'candy') {
+                    ctx.save();
+                    ctx.strokeStyle = accentLight;
+                    ctx.lineWidth = 4;
+                    ctx.strokeRect(48, 48, 984, 1254);
+                    ctx.strokeStyle = accent;
+                    ctx.lineWidth = 3;
+                    ctx.strokeRect(62, 62, 956, 1226);
+                    ctx.restore();
+                    drawStar(ctx, 145, 190, 5, 24, 10, accent);
+                    drawStar(ctx, 935, 190, 5, 24, 10, accent);
+                } else if (layout === 'nordic') {
+                    ctx.strokeStyle = accentLight;
+                    ctx.lineWidth = 4;
+                    ctx.strokeRect(55, 55, 970, 1240);
+                    for (let i = 0; i < 9; i++) {
+                        const x = 120 + i * 105;
+                        drawStar(ctx, x, 145, 4, 17, 7, i % 2 ? accent : foliage);
+                        drawStar(ctx, x, 1195, 4, 17, 7, i % 2 ? accent : foliage);
+                    }
+                    ctx.fillStyle = foliage;
+                    [[155,500],[925,500],[150,680],[930,680]].forEach(function (p) {
+                        ctx.beginPath();
+                        ctx.moveTo(p[0], p[1] - 42);
+                        ctx.lineTo(p[0] - 30, p[1] + 30);
+                        ctx.lineTo(p[0] + 30, p[1] + 30);
+                        ctx.closePath();
+                        ctx.fill();
+                    });
+                } else if (layout === 'ornament') {
+                    ctx.strokeStyle = accent;
+                    ctx.lineWidth = 12;
+                    ctx.beginPath();
+                    ctx.moveTo(540, 38);
+                    ctx.lineTo(540, 300);
+                    ctx.stroke();
+                    ctx.strokeStyle = accentLight;
+                    ctx.lineWidth = 4;
+                    ctx.beginPath();
+                    ctx.arc(540, 530, 255, 0, Math.PI * 2);
+                    ctx.stroke();
+                    ctx.fillStyle = accent;
+                    roundedRectPath(ctx, 500, 35, 80, 55, 12);
+                    ctx.fill();
+                    [[300,850],[780,850],[210,330],[870,330]].forEach(function (p) {
+                        drawStar(ctx, p[0], p[1], 4, 16, 7, accentLight);
+                    });
+                } else if (layout === 'gingerbread') {
+                    ctx.strokeStyle = accent;
+                    ctx.lineWidth = 5;
+                    roundedRectPath(ctx, 205, 260, 670, 605, 36);
+                    ctx.stroke();
+                    drawStar(ctx, 540, 230, 8, 31, 12, accentLight);
+                    drawStar(ctx, 150, 500, 4, 20, 8, foliage);
+                    drawStar(ctx, 930, 500, 4, 20, 8, accent);
+                } else if (layout === 'postcard') {
+                    ctx.fillStyle = 'rgba(255,255,255,.55)';
+                    ctx.fillRect(38, 235, 610, 810);
+                    ctx.strokeStyle = accent;
+                    ctx.lineWidth = 4;
+                    ctx.setLineDash([10, 11]);
+                    ctx.beginPath();
+                    ctx.moveTo(665, 260);
+                    ctx.lineTo(665, 1040);
+                    ctx.stroke();
+                    ctx.setLineDash([]);
+                    ctx.strokeRect(875, 265, 120, 140);
+                    drawStar(ctx, 935, 335, 5, 32, 13, accent);
+                    ctx.fillStyle = text;
+                    ctx.textAlign = 'center';
+                    ctx.font = '600 17px Inter, sans-serif';
+                    ctx.fillText('CHRISTMAS POST', 935, 435);
+                } else if (layout === 'aurora') {
+                    for (let i = 0; i < 4; i++) {
+                        ctx.strokeStyle = i % 2 ? 'rgba(155,225,199,.22)' : 'rgba(117,190,202,.2)';
+                        ctx.lineWidth = 44;
+                        ctx.beginPath();
+                        ctx.moveTo(-50, 180 + i * 50);
+                        ctx.bezierCurveTo(270, 40 + i * 55, 750, 360 + i * 25, 1130, 130 + i * 52);
+                        ctx.stroke();
+                    }
+                    for (let i = 0; i < 36; i++) {
+                        ctx.fillStyle = i % 3 ? 'rgba(255,255,255,.72)' : accentLight;
+                        ctx.beginPath();
+                        ctx.arc((i * 197 + 41) % 1080, (i * 109 + 73) % 270, i % 5 === 0 ? 3 : 1.8, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                } else if (layout === 'polaroid') {
+                    ctx.save();
+                    ctx.shadowColor = 'rgba(0,0,0,.24)';
+                    ctx.shadowBlur = 34;
+                    ctx.fillStyle = '#fffdf5';
+                    ctx.fillRect(230, 205, 620, 790);
+                    ctx.restore();
+                }
+                ctx.restore();
+            }
 
-                    renderBlessingCard();
+            function renderPoster() {
+                const W = 1080;
+                const H = 1350;
+                posterCanvas.width = W;
+                posterCanvas.height = H;
+                const ctx = posterCanvas.getContext('2d');
+                if (!ctx) return;
+
+                const template = TEMPLATES[state.template] || TEMPLATES.wreath;
+                const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+                bgGrad.addColorStop(0, template.bgTop);
+                bgGrad.addColorStop(1, template.bgBottom);
+                ctx.fillStyle = bgGrad;
+                ctx.fillRect(0, 0, W, H);
+
+                drawTemplateArtwork(ctx, template);
+                drawPhoto(ctx, state.photoImage, template.photo);
+
+                const copy = template.copy;
+                const textX = copy.align === 'left' ? copy.x : W / 2;
+                ctx.save();
+                ctx.textAlign = copy.align || 'center';
+                ctx.fillStyle = template.text;
+                ctx.font = template.layout === 'wreath'
+                    ? '700 49px Caveat, cursive'
+                    : template.layout === 'postcard'
+                        ? '700 40px "Playfair Display", serif'
+                        : '700 34px Cinzel, serif';
+                const titleEndY = wrapText(ctx, copy.title, textX, copy.titleY, copy.width, template.layout === 'postcard' ? 48 : 42);
+
+                const nameY = Math.max(copy.nameY, titleEndY + 45);
+                let nameSize = copy.align === 'left' ? 40 : 58;
+                ctx.font = '700 ' + nameSize + 'px "Playfair Display", serif';
+                while (ctx.measureText(state.userName).width > copy.width && nameSize > 30) {
+                    nameSize -= 2;
+                    ctx.font = '700 ' + nameSize + 'px "Playfair Display", serif';
+                }
+                ctx.fillStyle = template.accent;
+                ctx.fillText(state.userName, textX, nameY);
+
+                ctx.strokeStyle = template.accentLight;
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                if (copy.align === 'left') {
+                    ctx.moveTo(textX, nameY + 20);
+                    ctx.lineTo(textX + copy.width, nameY + 20);
+                } else {
+                    ctx.moveTo(W / 2 - 110, nameY + 20);
+                    ctx.lineTo(W / 2 + 110, nameY + 20);
+                }
+                ctx.stroke();
+
+                ctx.font = '500 29px "Playfair Display", serif';
+                ctx.fillStyle = template.text;
+                wrapText(ctx, copy.wish, textX, Math.max(copy.bodyY, nameY + 75), copy.width, 40);
+                ctx.restore();
+
+                if (state.tier === 'deluxe') {
+                    ctx.strokeStyle = 'rgba(190, 145, 57, 0.7)';
+                    ctx.lineWidth = 5;
+                    ctx.strokeRect(30, 30, W - 60, H - 60);
+                }
+            }
+
+            /* =================================================================
+               RESULT CONTROLS (Theme, Download, Reset)
+               ================================================================= */
+            templateButtons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const selected = btn.getAttribute('data-template');
+                    if (!TEMPLATES[selected]) return;
+                    state.template = selected;
+
+                    templateButtons.forEach(function (button) {
+                        button.setAttribute('aria-pressed', String(button === btn));
+                        button.className = button === btn
+                            ? 'template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-amber-400 bg-amber-500/25 text-amber-200 transition'
+                            : 'template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition';
+                    });
+
+                    renderPoster();
                 });
             });
 
@@ -1357,12 +1358,12 @@
                 try {
                     const link = document.createElement('a');
                     const safeName = (state.userName || 'christmas').replace(/[^a-z0-9]/gi, '_').toLowerCase();
-                    link.download = 'christmas_blessing_' + safeName + '.png';
-                    link.href = blessingCanvas.toDataURL('image/png', 1.0);
+                    link.download = 'christmas_poster_' + safeName + '.png';
+                    link.href = posterCanvas.toDataURL('image/png', 1.0);
                     document.body.appendChild(link);
                     link.click();
                     document.body.removeChild(link);
-                    showToast('Downloading your HD Christmas Blessing Card!', 'success');
+                    showToast('Downloading your HD Christmas poster!', 'success');
                 } catch (err) {
                     showToast('Could not download image. Please try taking a screenshot.', 'error');
                 }
