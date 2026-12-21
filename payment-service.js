@@ -10,10 +10,12 @@ function isValidTier(tier) {
 }
 
 function createRazorpayClient() {
-  const keyId = process.env.RZP_KEY_ID;
-  const keySecret = process.env.RZP_KEY_SECRET;
+  const keyId = process.env.RZP_KEY_ID || process.env.key_id;
+  const keySecret = process.env.RZP_KEY_SECRET || process.env.key_secret;
   if (!keyId || !keySecret) {
-    throw new Error('Missing RZP_KEY_ID or RZP_KEY_SECRET environment variables.');
+    throw new Error(
+      'Missing Razorpay credentials. Set RZP_KEY_ID and RZP_KEY_SECRET (or key_id and key_secret).'
+    );
   }
 
   return {

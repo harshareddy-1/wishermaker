@@ -34,7 +34,8 @@ rotate those keys in Razorpay before using the deployment.
 1. Connect the GitHub repository to Netlify. The included `netlify.toml`
    configures `npm run build`, publishes `dist`, and deploys the payment functions.
 2. In Netlify, open **Site configuration -> Environment variables** and add
-   `RZP_KEY_ID` and `RZP_KEY_SECRET`. Use Razorpay TEST credentials while testing.
+   `RZP_KEY_ID` and `RZP_KEY_SECRET`. Existing Netlify variables named `key_id`
+   and `key_secret` are also supported. Use Razorpay TEST credentials while testing.
 3. Trigger a new deploy after adding the variables. Use LIVE credentials only
    when you are ready to accept real payments.
 
