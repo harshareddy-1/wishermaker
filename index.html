@@ -243,16 +243,16 @@
                 <div class="mb-5">
                     <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Choose a poster layout</span>
                     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2">
-                        <button type="button" data-template="wreath" aria-pressed="true" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-amber-400 bg-amber-500/25 text-amber-200 transition">🌿 Evergreen Wreath</button>
-                        <button type="button" data-template="fireplace" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🔥 Fireplace</button>
-                        <button type="button" data-template="snowglobe" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">❄ Snow Globe</button>
-                        <button type="button" data-template="candy" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🍬 Candy Cane</button>
-                        <button type="button" data-template="nordic" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🌲 Nordic Winter</button>
-                        <button type="button" data-template="ornament" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🎄 Ornament</button>
-                        <button type="button" data-template="gingerbread" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🍪 Gingerbread</button>
-                        <button type="button" data-template="postcard" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">✉ Christmas Postcard</button>
-                        <button type="button" data-template="aurora" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🌌 Northern Lights</button>
-                        <button type="button" data-template="polaroid" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">📷 Family Polaroid</button>
+                        <button type="button" data-template="royalGold" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">👑 Royal Gold</button>
+                        <button type="button" data-template="wreath" aria-pressed="true" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-amber-400 bg-amber-500/25 text-amber-200 transition">🌿 Christmas Wreath</button>
+                        <button type="button" data-template="snowglobe" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">❄ Luxury Snow Globe</button>
+                        <button type="button" data-template="arch" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🏛 Christmas Arch</button>
+                        <button type="button" data-template="ornament" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🎄 Golden Ornament</button>
+                        <button type="button" data-template="window" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🪟 Winter Window</button>
+                        <button type="button" data-template="bethlehem" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">✦ Bethlehem Night</button>
+                        <button type="button" data-template="emerald" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">💚 Royal Emerald</button>
+                        <button type="button" data-template="floral" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">🌺 Festive Floral</button>
+                        <button type="button" data-template="magicalWinter" aria-pressed="false" class="template-btn px-3 py-2.5 rounded-xl text-xs font-semibold border border-slate-700 bg-slate-900/70 text-slate-300 transition">✨ Magical Winter</button>
                     </div>
                 </div>
 
@@ -379,135 +379,135 @@
             const STORAGE_KEY = 'christmas_blessing_payments_v1';
 
             const TEMPLATES = {
-                wreath: {
-                    label: 'Evergreen Wreath',
-                    layout: 'wreath',
-                    bgTop: '#f8f3e8',
-                    bgBottom: '#e9e2d4',
-                    accent: '#a52a1b',
-                    accentLight: '#c7a24a',
-                    foliage: '#777d5d',
-                    foliageLight: '#a4a481',
-                    text: '#554b3d',
-                    photo: { x: 240, y: 325, w: 600, h: 490, shape: 'rect' },
-                    copy: { title: 'Merry Christmas', wish: 'Wishing you a season filled with joy, love, and laughter.', titleY: 920, nameY: 976, bodyY: 1035, width: 860 }
+                royalGold: {
+                    label: 'Royal Gold',
+                    layout: 'royalGold',
+                    bgTop: '#4d1c2a',
+                    bgBottom: '#190d19',
+                    accent: '#8b3041',
+                    accentLight: '#efd28a',
+                    foliage: '#385345',
+                    foliageLight: '#71836b',
+                    text: '#fff3d7',
+                    photo: { x: 315, y: 295, w: 450, h: 545, shape: 'arch' },
+                    copy: { title: 'A Royal Christmas', wish: 'Wishing you a season of wonder, warmth, and golden memories.', titleY: 930, nameY: 990, bodyY: 1050, width: 900 }
                 },
-                fireplace: {
-                    label: 'Cozy Fireplace',
-                    layout: 'fireplace',
-                    bgTop: '#f7f2e7',
-                    bgBottom: '#e5d8c3',
-                    accent: '#8f6633',
-                    accentLight: '#d1ad5d',
-                    foliage: '#53664a',
-                    foliageLight: '#869072',
-                    text: '#493b30',
-                    photo: { x: 250, y: 330, w: 580, h: 480, shape: 'rounded' },
-                    copy: { title: 'Warm Christmas Wishes', wish: 'May your home be warm and your holidays full of cheer.', titleY: 910, nameY: 965, bodyY: 1025, width: 850 }
+                wreath: {
+                    label: 'Christmas Wreath',
+                    layout: 'wreath',
+                    bgTop: '#f4f0e2',
+                    bgBottom: '#d8d0b8',
+                    accent: '#9b2831',
+                    accentLight: '#dfbd67',
+                    foliage: '#214f3a',
+                    foliageLight: '#527653',
+                    text: '#3e332b',
+                    photo: { x: 300, y: 315, w: 480, h: 500, shape: 'rounded' },
+                    copy: { title: 'Merry Christmas', wish: 'Wishing you a season filled with joy, love, and laughter.', titleY: 930, nameY: 990, bodyY: 1050, width: 900 }
                 },
                 snowglobe: {
-                    label: 'Snow Globe',
+                    label: 'Luxury Snow Globe',
                     layout: 'snowglobe',
-                    bgTop: '#e9f7fb',
-                    bgBottom: '#b8dce8',
-                    accent: '#4d91a5',
-                    accentLight: '#ffffff',
-                    foliage: '#73939a',
-                    foliageLight: '#a8ccd3',
-                    text: '#244c5b',
-                    photo: { x: 315, y: 310, w: 450, h: 450, shape: 'circle' },
-                    copy: { title: "Season's Greetings", wish: 'Sending warm wishes for a peaceful and joyful Christmas.', titleY: 945, nameY: 995, bodyY: 1050, width: 840 }
+                    bgTop: '#e9f4f2',
+                    bgBottom: '#a8c8d4',
+                    accent: '#315f68',
+                    accentLight: '#f4dfaa',
+                    foliage: '#527766',
+                    foliageLight: '#a0b7a7',
+                    text: '#203d49',
+                    photo: { x: 315, y: 315, w: 450, h: 450, shape: 'circle' },
+                    copy: { title: "Season's Greetings", wish: 'Sending warm wishes for a peaceful and joyful Christmas.', titleY: 930, nameY: 990, bodyY: 1050, width: 900 }
                 },
-                candy: {
-                    label: 'Candy Cane',
-                    layout: 'candy',
-                    bgTop: '#fff8ed',
-                    bgBottom: '#f4e3d2',
-                    accent: '#b52020',
-                    accentLight: '#f4d28a',
-                    foliage: '#45734d',
-                    foliageLight: '#80a26b',
-                    text: '#65312b',
-                    photo: { x: 240, y: 315, w: 600, h: 510, shape: 'rounded' },
-                    copy: { title: 'Merry & Bright', wish: 'Hope your Christmas is merry, bright, and full of sweet moments.', titleY: 920, nameY: 975, bodyY: 1035, width: 850 }
-                },
-                nordic: {
-                    label: 'Nordic Winter',
-                    layout: 'nordic',
-                    bgTop: '#f8f8f2',
-                    bgBottom: '#e5eee7',
-                    accent: '#a8302a',
-                    accentLight: '#496b57',
-                    foliage: '#5e7864',
-                    foliageLight: '#91a58d',
-                    text: '#34483a',
-                    photo: { x: 270, y: 250, w: 540, h: 610, shape: 'rect' },
-                    copy: { title: 'Peace, Love & Christmas', wish: 'Wishing you a wonderful Christmas and a happy New Year.', titleY: 945, nameY: 995, bodyY: 1050, width: 840 }
+                arch: {
+                    label: 'Christmas Arch',
+                    layout: 'arch',
+                    bgTop: '#f6f0df',
+                    bgBottom: '#c9d1bd',
+                    accent: '#6c4935',
+                    accentLight: '#d6b66d',
+                    foliage: '#285941',
+                    foliageLight: '#71936b',
+                    text: '#394338',
+                    photo: { x: 300, y: 300, w: 480, h: 545, shape: 'arch' },
+                    copy: { title: 'A Season of Joy', wish: 'May your home be filled with light, laughter, and love.', titleY: 930, nameY: 990, bodyY: 1050, width: 900 }
                 },
                 ornament: {
                     label: 'Golden Ornament',
                     layout: 'ornament',
-                    bgTop: '#123d31',
-                    bgBottom: '#071e19',
-                    accent: '#d6ad50',
-                    accentLight: '#f3e1a2',
-                    foliage: '#426f54',
-                    foliageLight: '#6f936c',
-                    text: '#f9f0d7',
-                    photo: { x: 310, y: 300, w: 460, h: 460, shape: 'circle' },
-                    copy: { title: 'Christmas Joy', wish: 'May your holidays shine with joy and special memories.', titleY: 925, nameY: 980, bodyY: 1035, width: 840 }
+                    bgTop: '#123c32',
+                    bgBottom: '#071b1a',
+                    accent: '#c69335',
+                    accentLight: '#f2d98c',
+                    foliage: '#315b43',
+                    foliageLight: '#779168',
+                    text: '#fbf2da',
+                    photo: { x: 315, y: 315, w: 450, h: 450, shape: 'circle' },
+                    copy: { title: 'Christmas Joy', wish: 'May your holidays shine with joy and special memories.', titleY: 930, nameY: 990, bodyY: 1050, width: 900 }
                 },
-                gingerbread: {
-                    label: 'Gingerbread',
-                    layout: 'gingerbread',
-                    bgTop: '#f5e2c4',
-                    bgBottom: '#e8c99e',
-                    accent: '#8e4d2e',
-                    accentLight: '#fff8e9',
-                    foliage: '#63794c',
-                    foliageLight: '#9a9b65',
-                    text: '#573321',
-                    photo: { x: 250, y: 310, w: 580, h: 500, shape: 'rounded' },
-                    copy: { title: 'Sweet Christmas Wishes', wish: 'Wishing you a sweet Christmas and a New Year full of happiness.', titleY: 920, nameY: 975, bodyY: 1035, width: 850 }
+                window: {
+                    label: 'Winter Window',
+                    layout: 'window',
+                    bgTop: '#e9f2f1',
+                    bgBottom: '#a8bbc2',
+                    accent: '#6d4934',
+                    accentLight: '#e2c779',
+                    foliage: '#38624d',
+                    foliageLight: '#a5b6a2',
+                    text: '#35434a',
+                    photo: { x: 275, y: 285, w: 530, h: 550, shape: 'rect' },
+                    copy: { title: 'Winter Wishes', wish: 'Wishing you a bright and beautiful Christmas season.', titleY: 930, nameY: 990, bodyY: 1050, width: 900 }
                 },
-                postcard: {
-                    label: 'Christmas Postcard',
-                    layout: 'postcard',
-                    bgTop: '#f7f0df',
-                    bgBottom: '#e8dcc5',
-                    accent: '#a6332a',
-                    accentLight: '#557767',
-                    foliage: '#5a7867',
-                    foliageLight: '#9ba98b',
-                    text: '#413d36',
-                    photo: { x: 65, y: 270, w: 560, h: 735, shape: 'rect' },
-                    copy: { title: 'Holiday Greetings', wish: 'Sending love and warm Christmas wishes to you.', titleY: 370, nameY: 520, bodyY: 585, width: 330, align: 'left', x: 700 }
+                bethlehem: {
+                    label: 'Bethlehem Night',
+                    layout: 'bethlehem',
+                    bgTop: '#101b3b',
+                    bgBottom: '#25395a',
+                    accent: '#d5a848',
+                    accentLight: '#ffe9a6',
+                    foliage: '#304957',
+                    foliageLight: '#668075',
+                    text: '#fff3d5',
+                    photo: { x: 315, y: 300, w: 450, h: 545, shape: 'arch' },
+                    copy: { title: 'Peace on Christmas Night', wish: 'May a little light bring warmth and wonder to your season.', titleY: 930, nameY: 990, bodyY: 1050, width: 920 }
                 },
-                aurora: {
-                    label: 'Northern Lights',
-                    layout: 'aurora',
-                    bgTop: '#081c39',
-                    bgBottom: '#123b49',
-                    accent: '#a5e5c4',
-                    accentLight: '#f7df9c',
-                    foliage: '#5cb99a',
-                    foliageLight: '#89d4b8',
-                    text: '#f2f6ec',
-                    photo: { x: 250, y: 295, w: 580, h: 520, shape: 'rounded' },
-                    copy: { title: 'Magical Christmas', wish: 'May the magic of Christmas bring joy to your home.', titleY: 920, nameY: 975, bodyY: 1035, width: 850 }
+                emerald: {
+                    label: 'Royal Emerald',
+                    layout: 'emerald',
+                    bgTop: '#0d3a2c',
+                    bgBottom: '#061e1b',
+                    accent: '#bd963f',
+                    accentLight: '#f0d992',
+                    foliage: '#295541',
+                    foliageLight: '#648267',
+                    text: '#f7efd9',
+                    photo: { x: 300, y: 285, w: 480, h: 560, shape: 'oval' },
+                    copy: { title: 'An Elegant Christmas', wish: 'Wishing you timeless joy and beautiful moments together.', titleY: 930, nameY: 990, bodyY: 1050, width: 900 }
                 },
-                polaroid: {
-                    label: 'Family Polaroid',
-                    layout: 'polaroid',
-                    bgTop: '#e6efe6',
-                    bgBottom: '#d0dfd2',
-                    accent: '#a42e24',
-                    accentLight: '#cfad5c',
-                    foliage: '#5f765c',
-                    foliageLight: '#9eae8d',
-                    text: '#493b34',
-                    photo: { x: 285, y: 265, w: 510, h: 590, shape: 'rect' },
-                    copy: { title: 'Merry Christmas', wish: 'Wishing you precious moments with the people you love.', titleY: 930, nameY: 985, bodyY: 1040, width: 840 }
+                floral: {
+                    label: 'Festive Floral',
+                    layout: 'floral',
+                    bgTop: '#f7efe5',
+                    bgBottom: '#e4d5c8',
+                    accent: '#a72e39',
+                    accentLight: '#d6ae5b',
+                    foliage: '#315b43',
+                    foliageLight: '#7d9671',
+                    text: '#4b3835',
+                    photo: { x: 315, y: 285, w: 450, h: 560, shape: 'oval' },
+                    copy: { title: 'Merry & Bright', wish: 'May your Christmas bloom with happiness and love.', titleY: 930, nameY: 990, bodyY: 1050, width: 900 }
+                },
+                magicalWinter: {
+                    label: 'Magical Winter',
+                    layout: 'magicalWinter',
+                    bgTop: '#132c48',
+                    bgBottom: '#536f80',
+                    accent: '#d6b768',
+                    accentLight: '#f9f1d8',
+                    foliage: '#426456',
+                    foliageLight: '#a6c1bd',
+                    text: '#f8f4e7',
+                    photo: { x: 280, y: 300, w: 520, h: 540, shape: 'rounded' },
+                    copy: { title: 'Magical Winter Wishes', wish: 'May your Christmas sparkle with peace, joy, and wonder.', titleY: 930, nameY: 990, bodyY: 1050, width: 920 }
                 }
             };
 
@@ -1068,18 +1068,35 @@
                 ctx.closePath();
             }
 
-            function drawPhoto(ctx, image, photo) {
-                if (!image) return;
-                const { x, y, w, h, shape } = photo;
-                ctx.save();
+            function photoPath(ctx, photo, expand) {
+                const x = photo.x - expand;
+                const y = photo.y - expand;
+                const w = photo.w + expand * 2;
+                const h = photo.h + expand * 2;
                 ctx.beginPath();
-                if (shape === 'circle') {
+                if (photo.shape === 'circle') {
                     ctx.arc(x + w / 2, y + h / 2, Math.min(w, h) / 2, 0, Math.PI * 2);
-                } else if (shape === 'rounded') {
-                    roundedRectPath(ctx, x, y, w, h, 36);
+                } else if (photo.shape === 'oval') {
+                    ctx.ellipse(x + w / 2, y + h / 2, w / 2, h / 2, 0, 0, Math.PI * 2);
+                } else if (photo.shape === 'arch') {
+                    const radius = Math.min(w / 2, h);
+                    ctx.moveTo(x, y + h);
+                    ctx.lineTo(x, y + radius);
+                    ctx.arc(x + w / 2, y + radius, radius, Math.PI, 0);
+                    ctx.lineTo(x + w, y + h);
+                    ctx.closePath();
+                } else if (photo.shape === 'rounded') {
+                    roundedRectPath(ctx, x, y, w, h, Math.min(42, w / 8, h / 8));
                 } else {
                     ctx.rect(x, y, w, h);
                 }
+            }
+
+            function drawPhoto(ctx, image, photo, template) {
+                if (!image) return;
+                const { x, y, w, h } = photo;
+                ctx.save();
+                photoPath(ctx, photo, 0);
                 ctx.clip();
 
                 const scale = Math.max(w / image.width, h / image.height);
@@ -1089,184 +1106,421 @@
                 ctx.restore();
 
                 ctx.save();
-                ctx.strokeStyle = photo.shape === 'circle' ? '#f5d992' : 'rgba(255,255,255,0.82)';
-                ctx.lineWidth = 8;
-                if (shape === 'circle') {
+                ctx.lineJoin = 'round';
+                ctx.strokeStyle = template.accentLight;
+                ctx.lineWidth = 12;
+                photoPath(ctx, photo, 6);
+                ctx.stroke();
+                ctx.strokeStyle = 'rgba(255,255,255,.8)';
+                ctx.lineWidth = 2;
+                photoPath(ctx, photo, 14);
+                ctx.stroke();
+                ctx.restore();
+            }
+
+            function drawPineSprig(ctx, x, y, angle, length, color, lightColor) {
+                ctx.save();
+                ctx.translate(x, y);
+                ctx.rotate(angle);
+                ctx.lineCap = 'round';
+                ctx.strokeStyle = color;
+                ctx.lineWidth = 5;
+                ctx.beginPath();
+                ctx.moveTo(0, 0);
+                ctx.quadraticCurveTo(length * 0.52, -5, length, 0);
+                ctx.stroke();
+
+                for (let i = 10; i < length - 3; i += 10) {
+                    const progress = i / length;
+                    const needle = 9 + progress * 10;
+                    ctx.strokeStyle = i % 20 === 0 ? lightColor : color;
+                    ctx.lineWidth = 2.5;
                     ctx.beginPath();
-                    ctx.arc(x + w / 2, y + h / 2, Math.min(w, h) / 2 + 5, 0, Math.PI * 2);
+                    ctx.moveTo(i, 0);
+                    ctx.lineTo(i - needle * 0.38, -needle);
+                    ctx.moveTo(i, 0);
+                    ctx.lineTo(i - needle * 0.38, needle);
                     ctx.stroke();
-                } else if (shape === 'rounded') {
-                    roundedRectPath(ctx, x - 4, y - 4, w + 8, h + 8, 40);
-                    ctx.stroke();
-                } else {
-                    ctx.strokeRect(x - 4, y - 4, w + 8, h + 8);
                 }
                 ctx.restore();
             }
 
-            function drawLeafWreath(ctx, cx, cy, rx, ry, color, lightColor) {
-                for (let i = 0; i < 44; i++) {
-                    const angle = (i / 44) * Math.PI * 2;
+            function drawPineWreath(ctx, cx, cy, rx, ry, color, lightColor) {
+                for (let i = 0; i < 36; i++) {
+                    const angle = (i / 36) * Math.PI * 2;
                     const x = cx + Math.cos(angle) * rx;
                     const y = cy + Math.sin(angle) * ry;
-                    ctx.save();
-                    ctx.translate(x, y);
-                    ctx.rotate(angle + Math.PI / 2);
-                    ctx.fillStyle = i % 3 === 0 ? lightColor : color;
-                    ctx.beginPath();
-                    ctx.ellipse(0, -13, 9, 20, 0, 0, Math.PI * 2);
-                    ctx.fill();
-                    ctx.restore();
+                    const tangent = Math.atan2(ry * Math.cos(angle), -rx * Math.sin(angle));
+                    drawPineSprig(ctx, x, y, tangent, 78, i % 3 ? color : lightColor, color);
                 }
             }
 
-            function drawTemplateArtwork(ctx, template) {
-                const { layout, accent, accentLight, foliage, foliageLight, text } = template;
+            function drawBerryCluster(ctx, x, y, color, highlight) {
+                [[0, 0], [17, 7], [7, 19]].forEach(function (offset, index) {
+                    ctx.beginPath();
+                    ctx.fillStyle = color;
+                    ctx.arc(x + offset[0], y + offset[1], 10, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.beginPath();
+                    ctx.fillStyle = highlight;
+                    ctx.arc(x + offset[0] - 3, y + offset[1] - 3, 3, 0, Math.PI * 2);
+                    ctx.fill();
+                });
+            }
+
+            function drawPoinsettia(ctx, x, y, size, color, centerColor) {
                 ctx.save();
-
-                drawStar(ctx, 540, 105, 8, 26, 10, accentLight);
-
-                if (layout === 'wreath') {
-                    drawLeafWreath(ctx, 540, 570, 335, 275, foliage, foliageLight);
-                    ctx.fillStyle = accent;
-                    ctx.beginPath();
-                    ctx.ellipse(540, 287, 36, 20, -0.5, 0, Math.PI * 2);
-                    ctx.ellipse(540, 287, 36, 20, 0.5, 0, Math.PI * 2);
-                    ctx.fill();
-                    ctx.fillRect(534, 277, 12, 35);
-                    [[290, 485], [790, 650], [380, 815], [700, 340]].forEach(function (point) {
-                        ctx.fillStyle = accentLight;
-                        ctx.beginPath();
-                        ctx.arc(point[0], point[1], 13, 0, Math.PI * 2);
-                        ctx.fill();
-                        ctx.strokeStyle = 'rgba(255,255,255,.7)';
-                        ctx.lineWidth = 3;
-                        ctx.stroke();
-                    });
-                } else if (layout === 'fireplace') {
-                    ctx.fillStyle = accent;
-                    ctx.fillRect(175, 270, 730, 28);
-                    ctx.fillRect(220, 810, 640, 32);
-                    ctx.strokeStyle = accentLight;
-                    ctx.lineWidth = 4;
-                    ctx.strokeRect(220, 290, 640, 520);
-                    for (let i = 0; i < 7; i++) {
-                        ctx.fillStyle = i % 2 ? '#f0b65a' : '#db7441';
-                        ctx.beginPath();
-                        ctx.ellipse(365 + i * 58, 277, 7, 7, 0, 0, Math.PI * 2);
-                        ctx.fill();
-                    }
-                } else if (layout === 'snowglobe') {
-                    ctx.strokeStyle = 'rgba(255,255,255,.78)';
-                    ctx.lineWidth = 16;
-                    ctx.beginPath();
-                    ctx.arc(540, 540, 310, 0, Math.PI * 2);
-                    ctx.stroke();
-                    ctx.fillStyle = 'rgba(255,255,255,.7)';
-                    [[290,430,5],[760,400,7],[305,645,6],[775,620,5],[430,265,5],[675,280,4]].forEach(function (dot) {
-                        ctx.beginPath();
-                        ctx.arc(dot[0], dot[1], dot[2], 0, Math.PI * 2);
-                        ctx.fill();
-                    });
-                    ctx.fillStyle = accent;
-                    roundedRectPath(ctx, 395, 840, 290, 42, 16);
-                    ctx.fill();
-                    ctx.fillRect(435, 878, 210, 24);
-                } else if (layout === 'candy') {
+                ctx.translate(x, y);
+                for (let i = 0; i < 9; i++) {
                     ctx.save();
-                    ctx.strokeStyle = accentLight;
-                    ctx.lineWidth = 4;
-                    ctx.strokeRect(48, 48, 984, 1254);
-                    ctx.strokeStyle = accent;
-                    ctx.lineWidth = 3;
-                    ctx.strokeRect(62, 62, 956, 1226);
-                    ctx.restore();
-                    drawStar(ctx, 145, 190, 5, 24, 10, accent);
-                    drawStar(ctx, 935, 190, 5, 24, 10, accent);
-                } else if (layout === 'nordic') {
-                    ctx.strokeStyle = accentLight;
-                    ctx.lineWidth = 4;
-                    ctx.strokeRect(55, 55, 970, 1240);
-                    for (let i = 0; i < 9; i++) {
-                        const x = 120 + i * 105;
-                        drawStar(ctx, x, 145, 4, 17, 7, i % 2 ? accent : foliage);
-                        drawStar(ctx, x, 1195, 4, 17, 7, i % 2 ? accent : foliage);
-                    }
-                    ctx.fillStyle = foliage;
-                    [[155,500],[925,500],[150,680],[930,680]].forEach(function (p) {
-                        ctx.beginPath();
-                        ctx.moveTo(p[0], p[1] - 42);
-                        ctx.lineTo(p[0] - 30, p[1] + 30);
-                        ctx.lineTo(p[0] + 30, p[1] + 30);
-                        ctx.closePath();
-                        ctx.fill();
-                    });
-                } else if (layout === 'ornament') {
-                    ctx.strokeStyle = accent;
-                    ctx.lineWidth = 12;
+                    ctx.rotate((i / 9) * Math.PI * 2);
+                    ctx.fillStyle = i % 2 ? color : '#c94a45';
                     ctx.beginPath();
-                    ctx.moveTo(540, 38);
-                    ctx.lineTo(540, 300);
-                    ctx.stroke();
-                    ctx.strokeStyle = accentLight;
-                    ctx.lineWidth = 4;
-                    ctx.beginPath();
-                    ctx.arc(540, 530, 255, 0, Math.PI * 2);
-                    ctx.stroke();
-                    ctx.fillStyle = accent;
-                    roundedRectPath(ctx, 500, 35, 80, 55, 12);
+                    ctx.ellipse(0, -size * 0.48, size * 0.23, size * 0.52, 0, 0, Math.PI * 2);
                     ctx.fill();
-                    [[300,850],[780,850],[210,330],[870,330]].forEach(function (p) {
-                        drawStar(ctx, p[0], p[1], 4, 16, 7, accentLight);
-                    });
-                } else if (layout === 'gingerbread') {
-                    ctx.strokeStyle = accent;
-                    ctx.lineWidth = 5;
-                    roundedRectPath(ctx, 205, 260, 670, 605, 36);
-                    ctx.stroke();
-                    drawStar(ctx, 540, 230, 8, 31, 12, accentLight);
-                    drawStar(ctx, 150, 500, 4, 20, 8, foliage);
-                    drawStar(ctx, 930, 500, 4, 20, 8, accent);
-                } else if (layout === 'postcard') {
-                    ctx.fillStyle = 'rgba(255,255,255,.55)';
-                    ctx.fillRect(38, 235, 610, 810);
-                    ctx.strokeStyle = accent;
-                    ctx.lineWidth = 4;
-                    ctx.setLineDash([10, 11]);
-                    ctx.beginPath();
-                    ctx.moveTo(665, 260);
-                    ctx.lineTo(665, 1040);
-                    ctx.stroke();
-                    ctx.setLineDash([]);
-                    ctx.strokeRect(875, 265, 120, 140);
-                    drawStar(ctx, 935, 335, 5, 32, 13, accent);
-                    ctx.fillStyle = text;
-                    ctx.textAlign = 'center';
-                    ctx.font = '600 17px Inter, sans-serif';
-                    ctx.fillText('CHRISTMAS POST', 935, 435);
-                } else if (layout === 'aurora') {
-                    for (let i = 0; i < 4; i++) {
-                        ctx.strokeStyle = i % 2 ? 'rgba(155,225,199,.22)' : 'rgba(117,190,202,.2)';
-                        ctx.lineWidth = 44;
-                        ctx.beginPath();
-                        ctx.moveTo(-50, 180 + i * 50);
-                        ctx.bezierCurveTo(270, 40 + i * 55, 750, 360 + i * 25, 1130, 130 + i * 52);
-                        ctx.stroke();
-                    }
-                    for (let i = 0; i < 36; i++) {
-                        ctx.fillStyle = i % 3 ? 'rgba(255,255,255,.72)' : accentLight;
-                        ctx.beginPath();
-                        ctx.arc((i * 197 + 41) % 1080, (i * 109 + 73) % 270, i % 5 === 0 ? 3 : 1.8, 0, Math.PI * 2);
-                        ctx.fill();
-                    }
-                } else if (layout === 'polaroid') {
-                    ctx.save();
-                    ctx.shadowColor = 'rgba(0,0,0,.24)';
-                    ctx.shadowBlur = 34;
-                    ctx.fillStyle = '#fffdf5';
-                    ctx.fillRect(230, 205, 620, 790);
                     ctx.restore();
                 }
+                ctx.fillStyle = centerColor;
+                ctx.beginPath();
+                ctx.arc(0, 0, size * 0.19, 0, Math.PI * 2);
+                ctx.fill();
+                for (let i = 0; i < 5; i++) {
+                    ctx.beginPath();
+                    ctx.fillStyle = '#fff0bd';
+                    ctx.arc(Math.cos(i * 1.26) * size * 0.1, Math.sin(i * 1.26) * size * 0.1, size * 0.045, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+
+            function drawSnowflake(ctx, x, y, size, color) {
+                ctx.save();
+                ctx.translate(x, y);
+                ctx.strokeStyle = color;
+                ctx.lineWidth = 2.5;
+                ctx.lineCap = 'round';
+                for (let i = 0; i < 6; i++) {
+                    ctx.rotate(Math.PI / 3);
+                    ctx.beginPath();
+                    ctx.moveTo(0, 0);
+                    ctx.lineTo(0, -size);
+                    ctx.moveTo(0, -size * 0.62);
+                    ctx.lineTo(-size * 0.18, -size * 0.8);
+                    ctx.moveTo(0, -size * 0.62);
+                    ctx.lineTo(size * 0.18, -size * 0.8);
+                    ctx.stroke();
+                }
+                ctx.restore();
+            }
+
+            function drawTemplateArtwork(ctx, template) {
+                const { layout, accent, accentLight, foliage, foliageLight } = template;
+                ctx.save();
+
+                if (layout === 'royalGold') {
+                    const gold = ctx.createLinearGradient(0, 80, 1080, 1270);
+                    gold.addColorStop(0, '#fff0bd');
+                    gold.addColorStop(0.48, accentLight);
+                    gold.addColorStop(1, '#a97b36');
+                    ctx.strokeStyle = gold;
+                    ctx.lineWidth = 6;
+                    roundedRectPath(ctx, 42, 42, 996, 1266, 34);
+                    ctx.stroke();
+                    ctx.lineWidth = 2;
+                    roundedRectPath(ctx, 62, 62, 956, 1226, 28);
+                    ctx.stroke();
+                    [[112, 115, 0], [968, 115, Math.PI / 2], [112, 1235, -Math.PI / 2], [968, 1235, Math.PI]].forEach(function (corner) {
+                        ctx.save();
+                        ctx.translate(corner[0], corner[1]);
+                        ctx.rotate(corner[2]);
+                        ctx.strokeStyle = accentLight;
+                        ctx.lineWidth = 4;
+                        ctx.beginPath();
+                        ctx.moveTo(0, 72);
+                        ctx.bezierCurveTo(2, 20, 18, 8, 72, 0);
+                        ctx.bezierCurveTo(40, 4, 34, 20, 45, 28);
+                        ctx.stroke();
+                        drawStar(ctx, 3, 3, 4, 15, 7, accentLight);
+                        ctx.restore();
+                    });
+                    photoPath(ctx, template.photo, 23);
+                    ctx.fillStyle = '#f6e1a8';
+                    ctx.fill();
+                    drawPoinsettia(ctx, 540, 190, 33, accent, accentLight);
+                } else if (layout === 'wreath') {
+                    drawPineWreath(ctx, 540, 565, 355, 286, foliage, foliageLight);
+                    [[310, 370], [770, 425], [315, 730], [760, 745], [540, 275]].forEach(function (point, index) {
+                        drawBerryCluster(ctx, point[0], point[1], index % 2 ? '#9d2630' : accent, '#f2b77c');
+                    });
+                    ctx.strokeStyle = '#d9bd73';
+                    ctx.lineWidth = 3;
+                    ctx.beginPath();
+                    ctx.ellipse(540, 565, 376, 306, 0, 0, Math.PI * 2);
+                    ctx.stroke();
+                    drawPoinsettia(ctx, 540, 855, 27, accent, accentLight);
+                } else if (layout === 'snowglobe') {
+                    const glass = ctx.createRadialGradient(420, 350, 25, 540, 560, 330);
+                    glass.addColorStop(0, 'rgba(255,255,255,.58)');
+                    glass.addColorStop(1, 'rgba(220,246,255,.13)');
+                    ctx.fillStyle = glass;
+                    ctx.beginPath();
+                    ctx.arc(540, 555, 310, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.strokeStyle = 'rgba(255,255,255,.95)';
+                    ctx.lineWidth = 16;
+                    ctx.stroke();
+                    ctx.strokeStyle = accentLight;
+                    ctx.lineWidth = 3;
+                    ctx.beginPath();
+                    ctx.arc(540, 555, 294, 0, Math.PI * 2);
+                    ctx.stroke();
+                    [[280, 475], [805, 450], [275, 650], [795, 665], [390, 285], [685, 285], [350, 790], [730, 785]].forEach(function (point, index) {
+                        drawSnowflake(ctx, point[0], point[1], index % 2 ? 11 : 8, 'rgba(255,255,255,.9)');
+                    });
+                    const base = ctx.createLinearGradient(0, 850, 0, 925);
+                    base.addColorStop(0, '#f1dda4');
+                    base.addColorStop(0.28, accent);
+                    base.addColorStop(1, '#244c54');
+                    ctx.fillStyle = base;
+                    roundedRectPath(ctx, 365, 850, 350, 54, 18);
+                    ctx.fill();
+                    ctx.strokeStyle = '#fff1c8';
+                    ctx.lineWidth = 3;
+                    roundedRectPath(ctx, 365, 850, 350, 54, 18);
+                    ctx.stroke();
+                    ctx.fillStyle = 'rgba(255,255,255,.6)';
+                    ctx.fillRect(420, 912, 240, 13);
+                } else if (layout === 'arch') {
+                    photoPath(ctx, { x: 235, y: 235, w: 610, h: 665, shape: 'arch' }, 0);
+                    ctx.strokeStyle = '#d0b36e';
+                    ctx.lineWidth = 20;
+                    ctx.stroke();
+                    photoPath(ctx, { x: 252, y: 252, w: 576, h: 630, shape: 'arch' }, 0);
+                    ctx.strokeStyle = 'rgba(255,255,255,.9)';
+                    ctx.lineWidth = 3;
+                    ctx.stroke();
+                    for (let i = 0; i <= 20; i++) {
+                        const angle = Math.PI + (i / 20) * Math.PI;
+                        const x = 540 + Math.cos(angle) * 295;
+                        const y = 560 + Math.sin(angle) * 295;
+                        drawPineSprig(ctx, x, y, angle + Math.PI / 2, 45, foliage, foliageLight);
+                    }
+                    [[270, 545], [810, 545]].forEach(function (point) {
+                        drawPineSprig(ctx, point[0], point[1], point[0] < 540 ? Math.PI / 2 : -Math.PI / 2, 210, foliage, foliageLight);
+                        drawBerryCluster(ctx, point[0], point[1], '#a42c32', accentLight);
+                    });
+                    drawStar(ctx, 540, 218, 8, 25, 10, accentLight);
+                } else if (layout === 'ornament') {
+                    ctx.strokeStyle = 'rgba(236,211,144,.8)';
+                    ctx.lineWidth = 9;
+                    ctx.beginPath();
+                    ctx.moveTo(540, 50);
+                    ctx.lineTo(540, 270);
+                    ctx.stroke();
+                    ctx.fillStyle = accent;
+                    roundedRectPath(ctx, 487, 245, 106, 72, 13);
+                    ctx.fill();
+                    ctx.strokeStyle = accentLight;
+                    ctx.lineWidth = 4;
+                    roundedRectPath(ctx, 487, 245, 106, 72, 13);
+                    ctx.stroke();
+                    const ornament = ctx.createRadialGradient(420, 400, 18, 540, 565, 280);
+                    ornament.addColorStop(0, '#f9e8af');
+                    ornament.addColorStop(0.16, accent);
+                    ornament.addColorStop(0.72, '#9a6928');
+                    ornament.addColorStop(1, '#482e1e');
+                    ctx.fillStyle = ornament;
+                    ctx.beginPath();
+                    ctx.arc(540, 565, 265, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.strokeStyle = accentLight;
+                    ctx.lineWidth = 5;
+                    ctx.stroke();
+                    ctx.strokeStyle = 'rgba(255,240,190,.8)';
+                    ctx.lineWidth = 3;
+                    ctx.beginPath();
+                    ctx.arc(540, 565, 250, -2.35, -0.78);
+                    ctx.stroke();
+                    for (let i = 0; i < 3; i++) {
+                        ctx.strokeStyle = i === 1 ? 'rgba(255,239,183,.8)' : 'rgba(255,239,183,.38)';
+                        ctx.lineWidth = 3;
+                        ctx.beginPath();
+                        ctx.arc(540, 565, 235 + i * 10, 0.42, 2.72);
+                        ctx.stroke();
+                    }
+                    drawStar(ctx, 540, 265, 4, 13, 6, '#fff2c2');
+                } else if (layout === 'window') {
+                    ctx.save();
+                    ctx.shadowColor = 'rgba(35,51,59,.3)';
+                    ctx.shadowBlur = 26;
+                    ctx.fillStyle = '#79523c';
+                    ctx.fillRect(214, 225, 652, 670);
+                    ctx.restore();
+                    const frame = ctx.createLinearGradient(220, 235, 855, 885);
+                    frame.addColorStop(0, '#f5dda0');
+                    frame.addColorStop(0.22, '#9e7447');
+                    frame.addColorStop(0.5, '#d7bd7a');
+                    frame.addColorStop(1, '#624636');
+                    ctx.fillStyle = frame;
+                    ctx.fillRect(225, 235, 630, 650);
+                    ctx.strokeStyle = '#f4e3b4';
+                    ctx.lineWidth = 5;
+                    ctx.strokeRect(238, 248, 604, 624);
+                    ctx.strokeStyle = 'rgba(255,255,255,.85)';
+                    ctx.lineWidth = 3;
+                    ctx.strokeRect(255, 267, 570, 585);
+                    ctx.fillStyle = '#d9e8e8';
+                    ctx.fillRect(235, 850, 610, 24);
+                    [[270, 275], [810, 275]].forEach(function (point, index) {
+                        drawSnowflake(ctx, point[0], point[1], index ? 20 : 16, '#fffdf1');
+                    });
+                    drawPineSprig(ctx, 285, 865, 0, 175, foliage, foliageLight);
+                    drawPineSprig(ctx, 795, 865, Math.PI, 175, foliage, foliageLight);
+                    drawBerryCluster(ctx, 325, 855, '#a42d33', accentLight);
+                    drawBerryCluster(ctx, 755, 855, '#a42d33', accentLight);
+                } else if (layout === 'bethlehem') {
+                    const glow = ctx.createRadialGradient(540, 205, 2, 540, 205, 220);
+                    glow.addColorStop(0, 'rgba(255,231,157,.9)');
+                    glow.addColorStop(0.13, 'rgba(255,219,127,.3)');
+                    glow.addColorStop(1, 'rgba(255,218,125,0)');
+                    ctx.fillStyle = glow;
+                    ctx.fillRect(300, 0, 480, 430);
+                    ctx.strokeStyle = 'rgba(245,221,158,.42)';
+                    ctx.lineWidth = 2;
+                    for (let i = 0; i < 12; i++) {
+                        const angle = (i / 12) * Math.PI * 2;
+                        ctx.beginPath();
+                        ctx.moveTo(540 + Math.cos(angle) * 42, 205 + Math.sin(angle) * 42);
+                        ctx.lineTo(540 + Math.cos(angle) * 128, 205 + Math.sin(angle) * 128);
+                        ctx.stroke();
+                    }
+                    drawStar(ctx, 540, 205, 8, 48, 19, '#fff0b0');
+                    for (let i = 0; i < 34; i++) {
+                        const x = (i * 173 + 61) % 1080;
+                        const y = 95 + ((i * 97 + 31) % 225);
+                        ctx.fillStyle = i % 4 ? 'rgba(255,244,204,.68)' : '#fff1b4';
+                        ctx.beginPath();
+                        ctx.arc(x, y, i % 5 === 0 ? 3 : 1.8, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                    ctx.fillStyle = 'rgba(7,18,40,.75)';
+                    ctx.beginPath();
+                    ctx.moveTo(0, 810);
+                    for (let i = 0; i < 9; i++) {
+                        const x = i * 150;
+                        ctx.lineTo(x + 35, 810);
+                        ctx.lineTo(x + 35, 765 - (i % 3) * 18);
+                        ctx.lineTo(x + 95, 765 - (i % 3) * 18);
+                        ctx.lineTo(x + 95, 810);
+                    }
+                    ctx.lineTo(1080, 810);
+                    ctx.lineTo(1080, 905);
+                    ctx.lineTo(0, 905);
+                    ctx.closePath();
+                    ctx.fill();
+                    photoPath(ctx, { x: 295, y: 280, w: 490, h: 580, shape: 'arch' }, 0);
+                    ctx.strokeStyle = 'rgba(255,231,168,.7)';
+                    ctx.lineWidth = 3;
+                    ctx.stroke();
+                } else if (layout === 'emerald') {
+                    ctx.strokeStyle = 'rgba(231,203,129,.9)';
+                    ctx.lineWidth = 4;
+                    ctx.strokeRect(72, 72, 936, 1206);
+                    ctx.strokeStyle = 'rgba(231,203,129,.45)';
+                    ctx.lineWidth = 2;
+                    ctx.strokeRect(92, 92, 896, 1166);
+                    ctx.beginPath();
+                    ctx.ellipse(540, 565, 322, 390, 0, 0, Math.PI * 2);
+                    ctx.stroke();
+                    ctx.beginPath();
+                    ctx.ellipse(540, 565, 305, 373, 0, 0, Math.PI * 2);
+                    ctx.stroke();
+                    for (let i = 0; i < 8; i++) {
+                        const x = 150 + i * 112;
+                        drawStar(ctx, x, 145, 4, 12, 5, i % 2 ? accentLight : '#88a17d');
+                        drawStar(ctx, x, 1000, 4, 12, 5, i % 2 ? accentLight : '#88a17d');
+                    }
+                    [[190, 390], [890, 390], [190, 735], [890, 735]].forEach(function (point, index) {
+                        drawPineSprig(ctx, point[0], point[1], (index % 2 ? Math.PI : 0) + (index < 2 ? 0.55 : -0.55), 110, foliage, foliageLight);
+                    });
+                } else if (layout === 'floral') {
+                    ctx.strokeStyle = 'rgba(163,119,63,.7)';
+                    ctx.lineWidth = 3;
+                    ctx.beginPath();
+                    ctx.ellipse(540, 565, 286, 350, 0, 0, Math.PI * 2);
+                    ctx.stroke();
+                    ctx.beginPath();
+                    ctx.ellipse(540, 565, 300, 365, 0, 0, Math.PI * 2);
+                    ctx.stroke();
+                    [[255, 325], [825, 325], [255, 790], [825, 790]].forEach(function (point, index) {
+                        drawPineSprig(ctx, point[0], point[1], index < 2 ? 0.2 : Math.PI - 0.2, 160, foliage, foliageLight);
+                        drawPoinsettia(ctx, point[0], point[1], index % 2 ? 49 : 57, accent, accentLight);
+                    });
+                    drawBerryCluster(ctx, 310, 690, '#9e2934', accentLight);
+                    drawBerryCluster(ctx, 770, 450, '#9e2934', accentLight);
+                    [[165, 565], [915, 565]].forEach(function (point) {
+                        drawPineSprig(ctx, point[0], point[1], point[0] < 540 ? -0.2 : Math.PI + 0.2, 150, foliage, foliageLight);
+                    });
+                } else if (layout === 'magicalWinter') {
+                    ctx.strokeStyle = 'rgba(242,246,238,.62)';
+                    ctx.lineWidth = 3;
+                    roundedRectPath(ctx, 48, 48, 984, 1254, 34);
+                    ctx.stroke();
+                    ctx.strokeStyle = 'rgba(221,197,126,.66)';
+                    ctx.lineWidth = 2;
+                    roundedRectPath(ctx, 65, 65, 950, 1220, 28);
+                    ctx.stroke();
+                    for (let i = 0; i < 5; i++) {
+                        drawPineSprig(ctx, 82 + i * 18, 270 + i * 20, 0.44, 265, foliage, foliageLight);
+                        drawPineSprig(ctx, 998 - i * 18, 260 + i * 22, Math.PI - 0.48, 265, foliage, foliageLight);
+                    }
+                    for (let i = 0; i < 56; i++) {
+                        const x = (i * 197 + 41) % 1080;
+                        const y = 105 + ((i * 109 + 73) % 785);
+                        if (x > 255 && x < 825 && y > 275 && y < 865) continue;
+                        if (i % 5 === 0) {
+                            drawSnowflake(ctx, x, y, 10 + (i % 3) * 3, 'rgba(255,255,255,.82)');
+                        } else {
+                            ctx.fillStyle = i % 3 ? 'rgba(255,255,255,.72)' : accentLight;
+                            ctx.beginPath();
+                            ctx.arc(x, y, i % 4 === 0 ? 3 : 1.8, 0, Math.PI * 2);
+                            ctx.fill();
+                        }
+                    }
+                    ctx.strokeStyle = 'rgba(245,221,157,.8)';
+                    ctx.lineWidth = 3;
+                    ctx.beginPath();
+                    ctx.moveTo(110, 230);
+                    ctx.bezierCurveTo(340, 125, 730, 125, 970, 225);
+                    ctx.stroke();
+                    for (let i = 0; i < 9; i++) {
+                        const x = 145 + i * 98;
+                        const y = 196 - Math.sin((i / 8) * Math.PI) * 36;
+                        const bulb = ctx.createRadialGradient(x, y, 1, x, y, 17);
+                        bulb.addColorStop(0, '#fff8d7');
+                        bulb.addColorStop(1, 'rgba(242,209,127,0)');
+                        ctx.fillStyle = bulb;
+                        ctx.beginPath();
+                        ctx.arc(x, y, 17, 0, Math.PI * 2);
+                        ctx.fill();
+                        ctx.fillStyle = i % 2 ? '#f4d98f' : '#e8ede1';
+                        ctx.beginPath();
+                        ctx.arc(x, y, 5, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                }
+                ctx.restore();
+            }
+
+            function drawTemplateForeground(ctx, template) {
+                if (template.layout !== 'window') return;
+                ctx.save();
+                ctx.strokeStyle = 'rgba(255,247,221,.95)';
+                ctx.lineWidth = 8;
+                ctx.strokeRect(267, 277, 546, 566);
+                ctx.strokeStyle = 'rgba(255,255,255,.45)';
+                ctx.lineWidth = 2;
+                ctx.strokeRect(280, 290, 520, 540);
                 ctx.restore();
             }
 
@@ -1286,7 +1540,8 @@
                 ctx.fillRect(0, 0, W, H);
 
                 drawTemplateArtwork(ctx, template);
-                drawPhoto(ctx, state.photoImage, template.photo);
+                drawPhoto(ctx, state.photoImage, template.photo, template);
+                drawTemplateForeground(ctx, template);
 
                 const copy = template.copy;
                 const textX = copy.align === 'left' ? copy.x : W / 2;
@@ -1295,10 +1550,8 @@
                 ctx.fillStyle = template.text;
                 ctx.font = template.layout === 'wreath'
                     ? '700 49px Caveat, cursive'
-                    : template.layout === 'postcard'
-                        ? '700 40px "Playfair Display", serif'
-                        : '700 34px Cinzel, serif';
-                const titleEndY = wrapText(ctx, copy.title, textX, copy.titleY, copy.width, template.layout === 'postcard' ? 48 : 42);
+                    : '700 34px Cinzel, serif';
+                const titleEndY = wrapText(ctx, copy.title, textX, copy.titleY, copy.width, 42);
 
                 const nameY = Math.max(copy.nameY, titleEndY + 45);
                 let nameSize = copy.align === 'left' ? 40 : 58;
@@ -1307,8 +1560,12 @@
                     nameSize -= 2;
                     ctx.font = '700 ' + nameSize + 'px "Playfair Display", serif';
                 }
-                ctx.fillStyle = template.accent;
+                ctx.fillStyle = template.accentLight;
+                ctx.shadowColor = 'rgba(0,0,0,.24)';
+                ctx.shadowBlur = 8;
                 ctx.fillText(state.userName, textX, nameY);
+                ctx.shadowColor = 'transparent';
+                ctx.shadowBlur = 0;
 
                 ctx.strokeStyle = template.accentLight;
                 ctx.lineWidth = 2;
